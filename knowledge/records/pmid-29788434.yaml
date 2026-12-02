@@ -1,0 +1,46 @@
+source_id: '29788434'
+source_type: pmid
+source_tier: peer_reviewed
+source_url: https://pubmed.ncbi.nlm.nih.gov/29788434/
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: PMC6279300
+abstract_source: null
+language: en
+pmid: '29788434'
+doi: 10.1093/molehr/gay023
+pmcid: PMC6279300
+title: A novel mouse model of testicular granulosa cell tumors
+journal: Molecular Human Reproduction
+year: 2018
+first_author: Fang X
+study_type: genomic
+tumor_site: testis
+n_jgct_patients: null
+age_range: null
+alterations:
+- gene: TGFBR1
+  alteration: constitutive activation in mouse Sertoli/Leydig cells (Amhr2-Cre) causes testicular tumors resembling granulosa cell tumors
+  frequency: tumors in all 9 knockin males at about 2 months (0 of 10 controls)
+  notes: mouse model; not a human finding
+- gene: FOXL2
+  alteration: ectopic expression in mouse tumor nodules
+  frequency: null
+  notes: positive by immunohistochemistry and western blot in tumor testes but not controls; authors cite aberrant FOXL2 expression in human juvenile testicular GrCT (Kalfa 2008)
+treatments: []
+presentation: []
+key_findings:
+- 'Mice with constitutively active TGFBR1 targeted by Amhr2-Cre developed testicular tumors resembling granulosa cell tumors (GrCT) with full penetrance: macroscopic and microscopic tumors in all 9 mutant males but none of 10 controls at about 2 months; tumors were hemorrhagic and progressed to 5-6 months; the males were sterile with germ cell loss and no sperm in the epididymis.'
+- Tumors arose within or displaced seminiferous tubules, with proliferating Sertoli-like cells (Ki67/SOX9 co-localization at 1 month), increased cyclin D2, and tumor nodules positive for inhibin alpha, FOXO1 and FOXL2, with low SOX9, WT1 and CYP17A1 (arguing against Sertoli or Leydig cell tumors); FOXL2 was detected only in mutant testes by western blotting (n=4) and appeared in cells that had lost DMRT1.
+- Beta-catenin (CTNNB1) protein was significantly increased in the tumor testes (western blot n=4, P<0.001) with variable nuclear/cytoplasmic staining; phospho-SMAD2/3 levels were raised, consistent with enhanced TGFB/SMAD signaling.
+- 'Discussion statements about human disease (cited, not original): testicular adult-type GrCT is extremely rare and occurs after puberty; juvenile-type GrCT is about 1-4% of prepubertal testicular tumors, mostly in the first 6 months, and may be associated with chromosomal abnormalities and gonadal dysgenesis; aberrant FOXL2 expression has been linked to human juvenile GrCT of the testis. Because of the early onset of tumorigenesis the authors say the model''s potential for juvenile GrCT ''should be further explored''.'
+- The authors state the direct relevance of the findings to human testicular GrCT awaits investigation and that constitutive TGFBR1 activation is an experimental tool, not the genetic cause of the disease.
+relevance_to_jgct: Mouse model of testicular granulosa cell tumor with FOXL2-positive tumors; the authors propose it may model juvenile testicular GrCT, but no human JGCT is studied.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Pure mouse study; there are no human JGCT patients or samples, and the tumors are called testicular GrCT in general, not specifically juvenile type; the juvenile-type statements appear only in the discussion and rest on cited literature (Lawrence 1985, Shukla 2004, Dudani 2008, Young 1985, Kos 2005, Kalfa 2008). Included for its relevance to the biology of testicular JGCT.
+review_status: draft
+reviewed_by: null
+reviewed_on: null

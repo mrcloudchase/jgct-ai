@@ -1,0 +1,50 @@
+source_id: c60532e6af05
+source_type: url
+source_tier: peer_reviewed
+source_url: https://cyberleninka.ru/article/n/granulezokletochnye-opuholi-yaichnikov-diagnostika-i-lechenie-1
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://cyberleninka.ru/article/n/granulezokletochnye-opuholi-yaichnikov-diagnostika-i-lechenie-1
+abstract_source: null
+language: ru
+pmid: null
+doi: null
+pmcid: null
+title: Granulosa cell tumors of the ovary. Diagnosis and treatment
+journal: Onkoginekologiya
+year: 2014
+first_author: Zhordania KI
+study_type: review
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations:
+- gene: FOXL2
+  alteration: mutation (variant not specified)
+  frequency: 97% of adult-type tumors versus about 10% of juvenile-type tumors
+  notes: stated by the review citing the literature (ref. 36); not original data
+treatments: []
+presentation:
+- precocious puberty in about 80-82% of girls
+- early breast development
+- pubic and axillary hair
+- mucous or acyclic vaginal bleeding
+- growth acceleration
+key_findings:
+- Juvenile-type granulosa cell tumors (JGCT) are about 5% of ovarian granulosa cell tumors; the review cites Young and Scully that 85-97% of such tumors occur before age 30, and its comparison table states 97% arise in the first three decades of life, with the peak from 1 to 10 years of age.
+- 'About 80-82% of girls have signs of precocious puberty; about 90% (table: 95%) of JGCT are diagnosed at stage I; when there is extra-ovarian spread, the parietal and visceral peritoneum are usually involved and hematogenous metastases are rare. Bilateral JGCT occurs in about 2% (not more than 2% of cases).'
+- 'Morphology: JGCT are macroscopically similar to adult-type, often mixed solid-cystic; they look more anaplastic microscopically (no Call-Exner bodies, round nuclei without grooves, higher mitotic activity) but in the great majority of cases run a favorable course. Nuclear and cellular atypia are graded mild, moderate or marked.'
+- Aggressive course occurs in about 5-8% of JGCT, more malignant than adult-type, with recurrence within the first 2-3 years and rapid dissemination; the review therefore considers a 5-year follow-up after treatment sufficient for JGCT. About 10% of JGCT in adult women arise during pregnancy without effect on prognosis (cited).
+- JGCT is reported with some congenital anomalies (Ollier disease and Maffucci syndrome mentioned in the context), leading the authors to suggest a dysembryogenetic origin. FOXL2 mutation, pathognomonic for adult-type (97%), is stated to occur in only about 10% of juvenile-form tumors (cited).
+- 'Prognosis: favorable features for JGCT are stage I, age under 10 years, low mitotic activity, absence of necrosis and vascular invasion; unfavorable are stages II-IV, age over 10, high mitotic activity, necrosis and vascular invasion. Capsule rupture and tumor cells in peritoneal washings do not affect JGCT prognosis. Because malignant JGCT were so few, a prognostic rule could not be built; extra-ovarian spread had the highest information coefficient (0.205, p<0.01).'
+- 'Treatment: for stage I JGCT (almost always benign), unilateral adnexectomy is adequate and the contralateral ovary is biopsied only if its intactness is doubtful; no adjuvant treatment is needed for stage I. Late stages need radical cytoreductive surgery; some authors say the uterus and intact contralateral adnexa may be kept in young patients, but the review notes these observations are very few. Drug treatment of stage II-IV JGCT and recurrences is known only from single reports and no regimen of choice exists.'
+- Progression of JGCT is rare (5-8%) but usually stormy; recurrences arise mainly in the first three years; careful monitoring (inhibin B, estradiol, FSH, ultrasound, chest X-ray) is advised especially after intra-operatively found extra-ovarian spread.
+relevance_to_jgct: Russian-language review from the Blokhin Cancer Center with a full JGCT section (epidemiology, presentation, prognosis, surgery, adjuvant treatment, follow-up) that sets juvenile against adult type.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Language read: Russian (CyberLeninka HTML). A narrative review that combines literature figures with the authors'' own earlier series, without a methods section; all numbers are quoted from cited sources, not original to this paper, apart from the prognostic information coefficients which come from the authors'' earlier work (ref. 7). The authors'' own Blokhin series of 59 JGCT is reported in other papers (see the Kerzhkovskaya records) and is not repeated here with numbers. Inhibin B figures and adult-type data in the review are not extracted.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

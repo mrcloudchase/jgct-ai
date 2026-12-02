@@ -1,0 +1,60 @@
+source_id: 2658e4ad1539
+source_type: url
+source_tier: other
+source_url: https://research.library.mun.ca/13219/
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://memorial.scholaris.ca/bitstreams/e402e631-ce1d-4a8e-beb5-16acb0a6cb79/download
+abstract_source: null
+language: en
+pmid: null
+doi: null
+pmcid: null
+title: Characterization of spontaneous, juvenile-type granulosa cell tumours from SWR mice
+journal: Memorial University of Newfoundland (thesis)
+year: 2018
+first_author: Lewis C
+study_type: other
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations:
+- gene: EGFR/Egfr
+  alteration: protein overexpression by immunoblot, SWR-derived early mouse granulosa cell tumours versus normal ovary
+  frequency: about 10-fold higher in tumours than normal ovary (P < 0.0001) and than COV434 (P = 0.0007); n = 6 per group
+  notes: whole-tumour lysates; not cell-type resolved
+- gene: ESR2/Esr2
+  alteration: protein reduced
+  frequency: 2-fold lower in mouse tumours than normal ovary (P < 0.0001); COV434 a further 2-fold lower than tumours (4-fold lower than normal ovary)
+  notes: n = 6 per group
+- gene: SOX9/Sox9
+  alteration: protein increased in mouse tumours by polyclonal antibody; not confirmed as significant with monoclonal
+  frequency: about 10-fold higher than normal ovary (P = 0.0113) and about 20-fold higher than COV434 (polyclonal, n = 6); monoclonal antibody blot (n = 4) no significant difference; not detected in COV434
+  notes: 'IHC: Sox9-positive cell clusters in proliferative areas of 2 tumours, identity unresolved; normal ovary granulosa cells negative, some stromal cells positive'
+- gene: FOXL2/Foxl2
+  alteration: protein present, no difference
+  frequency: no significant difference among normal ovary, mouse tumours and COV434 (n = 5)
+  notes: FOXL2 detected in COV434 by immunoblot, whereas earlier reports found no or very low FOXL2 in COV434
+- gene: CYP19A1, FSHR
+  alteration: protein present
+  frequency: no difference between tumours and normal ovary; CYP19A1 about 4-fold higher in COV434 than in mouse tumours (P = 0.0254, n = 6); FSHR equal in all groups (n = 5)
+  notes: null
+treatments: []
+presentation: []
+key_findings:
+- 'Design: six early spontaneous granulosa cell tumours (collected at 6-8 weeks from SWR.CAST-X1 congenic or (SWR x SWR.CAST-X1) F1 females; 32 tumours in 288 F1 females at 6 weeks, 11.1%) were compared by immunoblot with age-matched normal whole ovaries and with lysates of the human COV434 cell line (a granulosa cell tumour line from a 27-year-old woman used as a juvenile-type model); Sox9 was further examined by immunohistochemistry.'
+- Cyp19a (aromatase), Fshr and Foxl2 protein were detected in all three sample types, with no significant difference between mouse tumours and normal ovary; Cyp19a was about 4-fold higher in COV434 than in mouse tumours.
+- Egfr protein was about 10-fold higher in mouse tumours than normal ovary (P < 0.0001) and than COV434 (P = 0.0007); this agrees with an earlier report in SWR tumours cited by the thesis. The author suggests anti-EGFR therapy 'may be a viable option', a preclinical hypothesis only; EGFR subtypes were not studied.
+- Esr2 (estrogen receptor beta) protein was 2-fold lower in mouse tumours than normal ovary (P < 0.0001) and lower again in COV434; the author reads reduced Esr2 as a possible tumour-suppressor contribution.
+- Sox9, a male gonad factor normally absent from granulosa cells, was about 10-fold higher in tumours by one antibody (P = 0.0113) but this was not significant with a second, monoclonal antibody (n = 4); by IHC, Sox9-positive cells occurred in clusters within two tumours while granulosa cells of normal follicles were negative. Whether the positive cells are tumour cells or stromal cells could not be determined. COV434 had no detectable Sox9.
+- Foxl2 protein was retained in mouse tumours (no difference from normal ovary), which the author notes matches the subset of human juvenile granulosa cell tumours with normal FOXL2 cited from the literature; Foxl2 IHC failed because of fixation, so nuclear localisation was not confirmed. Mouse tumours at this stage are early, benign lesions, unlike the metastatic origin of COV434.
+- 'Limitations stated: whole-tissue lysates mix cell types; small n (4-6); the human comparator is a single cell line, so no primary human tumour data are reported.'
+relevance_to_jgct: Preclinical protein profile of SWR mouse juvenile-type tumours versus normal ovary and the COV434 human cell line (EGFR up, ESR2 down, SOX9 uncertain, FOXL2 retained); it offers leads only and does not examine human patient tumours.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'MSc thesis (Faculty of Medicine), Memorial University of Newfoundland, May 2018; supervisors Dr Ann Dorward and Dr Jules Dore. No human patients or primary human tumours; human material is the COV434 cell line only. The thesis does not name any paper arising from it. Text inconsistency: the Results introduction lists Esr1 but the analysed protein is Esr2. The Foxl2 mouse-tumour result is also cited in the 2023 PhD thesis as ''Lewis 2018''. Whole thesis read except the reference list and appendices.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

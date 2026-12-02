@@ -1,0 +1,59 @@
+source_id: 10.48336/pcjq-ez91
+source_type: doi
+source_tier: other
+source_url: https://doi.org/10.48336/pcjq-ez91
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://research.library.mun.ca/14530/1/thesis.pdf
+abstract_source: null
+language: en
+pmid: null
+doi: 10.48336/pcjq-ez91
+pmcid: null
+title: Genetic and endocrine factors influencing juvenile-onset granulosa cell tumourigenesis
+journal: Memorial University of Newfoundland (thesis)
+year: 2023
+first_author: Smith KN
+study_type: genomic
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations:
+- gene: Gct1 locus (mouse distal Chr 4; human orthologous region 1p36.21-22)
+  alteration: fine mapping with SNP markers on subcongenic lines, then whole-locus NGS and array CGH in SWR
+  frequency: 'interval narrowed to 1.65 Mb (GRCm38; 48 genetic entities: 11 protein-coding genes, 6 non-coding transcripts, 1 EST, 30 pseudogenes; 18 candidate genes)'
+  notes: 'NGS: 22,362 variants in three SWR lines reduced to 169 novel homozygous variants in the interval, only 1 in a coding sequence (Zfp986, judged a likely false call); 12 Chr 4 copy number changes in SWR versus resistant Line 4-5, two inside Gct1'
+- gene: Dhrs3 (mouse; human DHRS3, 1p36)
+  alteration: c.460-3C>T intron 3 acceptor splice-region variant in SWR (validated by Sanger sequencing)
+  frequency: present in all three SWR samples, absent in Line 4-5; predicted highly pathogenic by three in silico tools
+  notes: RT-PCR found an exon-4-skipped transcript (187 bp) in both SWR and resistant Line 4-5 ovaries, so it was not SWR-specific; no functional proof that it is Gct1
+- gene: Ar (androgen receptor)
+  alteration: granulosa-cell-specific deletion (Arflox x Amhr2-cre) on SWR background
+  frequency: 0 of 32 females with AR-negative granulosa cells developed a tumour (0/13 DHEA, 0/19 testosterone) versus 17 of 79 with AR-positive granulosa cells (8/45 DHEA, 17.8%; 9/34 testosterone, 26.5%); P = 0.0027
+  notes: Cre deletion was variable (many knockouts retained AR in some granulosa cells); all 17 tumours were AR-positive; no tumours in the C57BL/6J background (0/51 AR-positive, 0/1 AR-negative)
+- gene: Foxl2 (mouse)
+  alteration: one engineered Foxl2-GCE (CreERT2 knock-in) allele on SWR background
+  frequency: 0 of 83 SWR.Foxl2GCE/+ females developed a tumour (0/60 DHEA, 0/23 testosterone) versus 17.6% for SWR given DHEA (P = 0.0006) and 17.4% for dietary testosterone (P = 0.0256)
+  notes: unclear whether Foxl2 haploinsufficiency or the GCE construct causes the resistance; Foxl2 coding sequence identical in SWR, SJL and C57BL/6J, and no c.402C>G-equivalent change in three SWR tumours
+treatments: []
+presentation: []
+key_findings:
+- 'Model: SWR female mice develop juvenile-onset granulosa cell tumours at puberty (spontaneous incidence at most about 1%, about 20% with pubertal DHEA or testosterone); the thesis says these tumours share histological, endocrine and malignant features with human juvenile granulosa cell tumours. Three loci are central: Gct1 (Chr 4, driver, DHEA-responsive), Gct4 (Chr X, modifier, candidate androgen receptor) and Gct6 (Chr X, suppressor).'
+- 'Gct1 fine mapping: two new SNP markers narrowed the interval from 1.86 Mb to 1.65 Mb (GRCm38); no further informative recombinants could be made. The interval holds 11 protein-coding genes, six non-coding transcripts and 30 pseudogenes, and corresponds to human chromosome 1p36.21-22.'
+- Sequencing and copy number analysis of the interval found no coding variant that was convincing. The leading candidate is a splice-acceptor variant in Dhrs3 (c.460-3C>T, validated by Sanger sequencing and predicted highly pathogenic), but ovarian RT-PCR showed the same exon-4-skipped transcript in SWR and in tumour-resistant Line 4-5 mice, so its effect is unproven. Twelve Chr 4 copy number differences were found, two within Gct1.
+- 'Treatment tests of candidate pathways at puberty were small and inconclusive: TNF plus DHEA gave tumours in 5 of 19 SWR females (26.3%) and DHEA alone in 6 of 38 (15.8%); retinoic acid pellets with DHEA gave 0 of 10 (0 of 9 without DHEA); retinaldehyde with DHEA 6.7% (vehicle with DHEA 5.6%); none of the agents caused tumours without DHEA or in resistant Line 4-5 mice.'
+- 'Androgen receptor required: when granulosa-cell AR was successfully removed in SWR females, 0 of 32 treated with DHEA or testosterone developed tumours versus 17 of 79 females with AR-positive granulosa cells (P = 0.0027); all 17 tumours contained AR-positive tumour cells. The Cre deletion was leaky, so the result rests on females scored AR-negative by blinded immunohistochemistry. No tumours arose in the C57BL/6J background even with AR present (0 of 51), so AR action depends on the SWR Gct1 allele (and on a permissive Gct6 allele).'
+- 'Foxl2 allele: SWR females carrying one engineered Foxl2-GCE allele were completely resistant to androgen-induced tumours (0 of 83), which blocked the planned lineage tracing of the tumour cell of origin. The author reads this as the ovarian specification pathway involving Foxl2 acting with Gct1; the Foxl2 coding sequence did not differ between SWR and SJL, and no FOXL2 c.402C>G-equivalent change was found in SWR tumours, in contrast to human adult-type tumours.'
+- A fluorescent reporter strain (SWR.ROSA mT/mG) kept tumour susceptibility (10.0%, 2 DHEA-treated mice). In utero tamoxifen (needed for lineage tracing) was highly toxic to pregnancies and left only 9 live pups; of 4 SWR females exposed to tamoxifen in utero 2 had tumours, versus 1 of 3 vehicle controls (too few to compare).
+- 'Proposed two-stage model: Gct1 action and normal Foxl2 expression in the developing ovary establish susceptibility; androgen signalling through AR (Gct4) at puberty initiates the tumour in the first follicle wave. The author suggests AR antagonists could be tested in the mouse model and that the SWR strain''s findings are potentially relevant to paediatric juvenile granulosa cell tumours (not tested in humans).'
+relevance_to_jgct: 'Preclinical mouse genetics and endocrinology only: shows androgen receptor signalling in granulosa cells and a Foxl2-dependent pathway are required in the SWR model and nominates Dhrs3 (human 1p36) as an unproven candidate gene, without testing any human tumour.'
+conflicts_with: []
+overlaps_with:
+- url-3790715f70c2
+superseded_by: null
+retracted: false
+notes: 'PhD thesis (Division of BioMedical Sciences, Cancer and Development), Memorial University of Newfoundland; title page dated October 2020, repository DOI and OpenAlex date 2023; author K N Smith; supervisor Dr Ann Dorward, committee Drs Sevtap Savas and Laura Gillespie. No human patients or tumours were studied. The thesis background chapter reviews literature on human juvenile tumours (for example GNAS, AKT1, DICER1, FOXL2 findings from other papers); those are not findings of this thesis and are not recorded here. Chapter 2 builds on the author''s 2011 MSc thesis and Smith et al., Mammalian Genome 24:63-71 (2013; ledger pmid:23179634, no record); Gct4/Gct6 mapping papers (Dorward 2013, pmid:23299801) are likewise unrecorded. No paper from chapters 3-4 is named in the thesis. Work on Slc25a53 as a Gct6 candidate is cited as in progress (Cruickshank). Read in full: summary, results and discussion of chapters 2-4, overall summary, future directions, and the introductions on granulosa cell tumours
+  and the SWR model; the long general physiology introduction, chapter 2-4 methods, chapter 3-4 background reviews, references and appendices were skimmed or not read.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

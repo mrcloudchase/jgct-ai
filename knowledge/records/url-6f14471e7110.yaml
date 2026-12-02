@@ -1,0 +1,52 @@
+source_id: 6f14471e7110
+source_type: url
+source_tier: other
+source_url: https://research.library.mun.ca/8459/
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://research.library.mun.ca/8459/1/Rabie_Zoha_masters.pdf
+abstract_source: null
+language: en
+pmid: null
+doi: null
+pmcid: null
+title: 'The Chr X-linked Gct6 locus: A granulosa cell tumor suppressor in mice'
+journal: Memorial University of Newfoundland (thesis)
+year: 2015
+first_author: Rabie Z
+study_type: genomic
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations:
+- gene: Gct6 locus (mouse distal Chr X, 1.019 Mbp, 20 annotated genes)
+  alteration: C57BL/6 (C57) allele transferred into SWR (SWR.C57-X congenic); paternal progeny test with DHEA at puberty, tumours scored at 8 weeks
+  frequency: '1 of 108 daughters with a tumour (Line 1: 0 of 50; Line 2: 1 of 58) versus 9 of 51 for SWR (Fisher exact P = 0.00016); homozygous Gct6C57 females 0 of 39'
+  notes: Gct6 C57 acted like the CAST allele (0 of 58) as a tumour suppressor; the thesis had no concurrent SWR control in the same experiment (9/51 is the historical control cited from earlier work, and an ongoing SWR DHEA experiment in the lab gave 8/52, 15.4%)
+- gene: Slc25a53 (mouse; human SLC25A53, MCART6)
+  alteration: coding-region repeat deletion/insertion in all five tumour-permissive strains (SWR, SJL, PL/J, BUB/BnJ, ST/bJ) but not in the suppressive C57 and CAST
+  frequency: 28 bp repeat deleted in SWR, SJL/Bm, BUB/BnJ and PL/J; ST/bJ has an 8 bp upstream deletion plus a 28 bp repeat insertion; C57 and CAST intact (315 bp amplicon)
+  notes: the NGS-reported missense SNP (Thr to Ile) did not itself co-segregate with phenotype; the thesis ranks Slc25a53 the best candidate for Gct6 but no functional test was done; Slc25a53 is an orphan mitochondrial carrier with no known substrate
+- gene: BC065397, Esx1, Tmsb15l, Tmsb15b1 (mouse)
+  alteration: non-synonymous or frameshift variants between SWR and C57, confirmed by Sanger sequencing
+  frequency: not conserved across the permissive strains
+  notes: given low priority; BC065397 has no human ortholog
+treatments: []
+presentation: []
+key_findings:
+- 'Model: SWR female mice develop juvenile-type granulosa cell tumours at puberty. Besides the driver locus Gct1 (Chr 4) and a modifier Gct4 (Chr X, candidate androgen receptor), the Chr X locus Gct6 acts as a suppressor: the CAST-derived allele blocks tumours even with DHEA or testosterone and even with Gct1 of SWR origin, with a strong paternal parent-of-origin effect. Gct6 was mapped earlier to 1.019 Mbp containing 20 annotated genes.'
+- 'Congenic test: SWR.C57-X mice (C57BL/6 genome at Gct6 on an SWR background) were crossed to SWR females and daughters given DHEA at puberty. Only 1 of 108 daughters had a tumour (0 of 50 in Line 1, which also carried the C57 Gct4 allele; 1 of 58 in Line 2) versus 9 of 51 for SWR (Fisher P = 0.00016), and 0 of 39 homozygous Gct6 C57 females, showing C57 shares the suppressor allele with CAST.'
+- The single tumour from Line 2 had histology like an SWR tumour. The reciprocal (maternal-inheritance) test described in the methods was not reported in the results, so the paternal effect was assumed from earlier CAST work.
+- Targeted capture and next-generation sequencing of the Gct6 locus at The Jackson Laboratory found 1,151 homozygous variants for SWR versus C57 and 4,053 for CAST versus C57; after removing 3 shared SWR/CAST variants and 402 where CAST matched C57, 746 variants remained (463 intronic, 75 exonic, 208 intergenic), of which 10 were exonic coding and 5 non-synonymous. (The discussion text quotes 4,682 CAST variants, inconsistent with the 4,053 in the Results.)
+- Sanger sequencing confirmed the five non-synonymous variants (in BC065397, Esx1, Slc25a53, Tmsb15b1, Tmsb15l) and found a previously unreported 28 bp repeat deletion in Slc25a53 in SWR. None of the four other genes' variants was conserved across the five permissive strains.
+- Allele analysis across five permissive strains (SWR, SJL/J, PL/J, BUB/BnJ, ST/bJ) and two suppressive strains (CAST, C57) showed every permissive strain has a coding-region deletion or insertion in Slc25a53 (inferred frameshift) while C57 and CAST do not, making Slc25a53 the leading candidate for Gct6; the author proposes SWR may be a natural null for it, to be tested by expression and protein studies.
+- The paternal effect at two distant X-linked loci (Gct4 and Gct6) is interpreted by the author as suggesting X-inactivation bias in the first wave of follicles; this was not tested in the thesis.
+relevance_to_jgct: 'Preclinical mouse genetics only: identifies Slc25a53 as a candidate suppressor of androgen-driven juvenile-type granulosa cell tumour initiation in the SWR model, and the author suggests testing the human SLC25A53 gene or protein in human JGCT specimens, which this thesis did not do.'
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'MSc (Medicine) thesis, Memorial University of Newfoundland, May 2015; supervisor Dr Ann Dorward. No human patients or tumours studied. Related published work: the Gct4/Gct6 mapping by Dorward et al., Epigenetics 2013 (ledger pmid:23299801, skipped, no record) and the Gct1 fine map by Smith et al. 2013 (pmid:23179634); the thesis says results were presented at the 7th Canadian Conference on Ovarian Cancer Research (2014) and cites a related ovarian cancer meeting abstract (ledger doi:10.1158/1078-0432.ovca13-a9, skipped). The 2023 PhD thesis of K Smith cites this work and lists Slc25a53 as under further study (Cruickshank, in progress). Sequence-alignment figures and appendices were skimmed; chapters 1-6 were otherwise read.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

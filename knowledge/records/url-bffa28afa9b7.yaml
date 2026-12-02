@@ -1,0 +1,42 @@
+source_id: bffa28afa9b7
+source_type: url
+source_tier: other
+source_url: https://cyberleninka.ru/article/n/analiz-rezultatov-lecheniya-granulyozokletochnoy-opuholi-vzroslogo-i-yuvenilnogo-tipov
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://cyberleninka.ru/article/n/analiz-rezultatov-lecheniya-granulyozokletochnoy-opuholi-vzroslogo-i-yuvenilnogo-tipov
+abstract_source: null
+language: ru
+pmid: null
+doi: null
+pmcid: null
+title: Analysis of treatment results of granulosa cell tumor of adult and juvenile types
+journal: Ekonomika i sotsium
+year: 2021
+first_author: Kodirkhanova MK
+study_type: other
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations: []
+treatments: []
+presentation:
+- hyperestrogenism (signs of pseudo-precocious puberty, menstrual disorders) in 69.4% of juvenile-type cases
+- childhood age in 52.5% of juvenile-type patients, somatically healthy
+key_findings:
+- Most patients with juvenile-type granulosa cell tumor (JGCT) (52.5%) were in childhood and somatically healthy; adult-type tumors occurred mainly peri- and postmenopausally (67%). The difference is stated as statistically significant (p<0.05).
+- A clinical picture of hyperestrogenism (signs of pseudo-precocious puberty, menstrual disorders) was present in 69.4% of JGCT, versus dyshormonal symptoms in 84.4% of adult-type tumors.
+- Most granulosa cell tumors (all types together) were found in stage I (89.7%). Late stages (II-IV) and disease progression were significantly more frequent in adult-type tumors (20% and 38.3%) than in JGCT (6.8% and 8.5%) (p<0.05); the authors conclude juvenile tumors generally run a more favorable course.
+- In the rare progressing JGCT (8.5%) the tumors behave extremely malignantly; recurrences and metastases of JGCT arose within the first three years after treatment, significantly earlier than in adult-type tumors (p<0.05).
+- 'Stated surgical recommendation: stage I JGCT is adequately treated by adnexectomy on the affected side; for advanced (II-IV) JGCT the operation should be radical and guided by the location of metastases; if uterus and contralateral adnexa are free of tumor there is no need to extend to pan-hysterectomy.'
+- 'Stated drug-treatment recommendation: no adjuvant drug treatment for stage I JGCT after radical surgery; progression occurred in all cases of late-stage (II-IV) JGCT, so full postoperative drug treatment is needed for them.'
+- 'DNA flow cytometry: 90.9% of JGCT were aneuploid, and in this variant aneuploidy was not a poor prognostic sign. The most important factor for progression of JGCT was extra-ovarian spread: stage I favorable, stages II-IV unfavorable.'
+relevance_to_jgct: Russian-language summary of treatment and prognosis of juvenile- versus adult-type granulosa cell tumors with several JGCT-specific percentages (stage, progression, aneuploidy), though without a stated cohort size.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Language read: Russian (CyberLeninka HTML). The source states no number of patients and no denominators; its methods say only that patients with recurrences and metastases treated at ''AOOD'' (abbreviation not expanded, apparently an oncology dispensary in Andijan, Uzbekistan) were analysed retrospectively. The results and conclusions read like a summary of Russian-literature series (nine references, the main ones Russian dissertations or reviews) rather than a described cohort, so whether these are original data is unclear and they should not be treated as an independent cohort. The text also says the adult/juvenile split is in WHO classification ''no. 9 (1973)'' since 1995, which is internally inconsistent. Journal and issue (Ekonomika i sotsium 2021, no. 11-2 (90)) are from page metadata; the journal is not a medical one.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

@@ -1,0 +1,49 @@
+source_id: 3790715f70c2
+source_type: url
+source_tier: other
+source_url: https://research.library.mun.ca/11446/
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://memorial.scholaris.ca/bitstreams/b2daa897-7552-43b1-b74f-366e8c5c1b0b/download
+abstract_source: null
+language: en
+pmid: null
+doi: null
+pmcid: null
+title: Positional cloning of the GCT1 granulosa cell tumor susceptibility locus in SWR inbred mice
+journal: Memorial University of Newfoundland (thesis)
+year: 2011
+first_author: Smith KN
+study_type: genomic
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations:
+- gene: Gct1 locus (mouse distal Chr 4; human orthologous region 1p36.22)
+  alteration: phenotypic fine mapping with recombinant subcongenic lines derived from Line 4-3 (SWR genome with a CAST segment)
+  frequency: 'DHEA-treated females: 27.3% (Line 4-11), 18.4% (4-13), 17.6% (4-15) with tumours versus 0% in Lines 4-3, 4-12, 4-14, 4-16 (P < 0.0026); about 44-55 females per line'
+  notes: Interval refined from 6.48 Mb to 2.6 Mb and then, with a new SNP marker (D4kns1), to 1.51 Mb (NCBI m37) holding 43 annotated entities (15 protein-coding genes, 4 processed transcripts, 4 non-coding RNA genes, 20 pseudogenes); 23 non-pseudogene entities were the candidate list
+- gene: Tnfrsf1b (mouse)
+  alteration: expression and sequence comparison, SWR versus tumour-resistant Line 4-T and C57BL/6
+  frequency: no significant difference in ovarian mRNA between DHEA-treated SWR and Line 4-T, or between DHEA-treated and empty-capsule SWR, in three repeated qPCR experiments
+  notes: Sequencing of the cDNA found 12 SNPs and two 3' UTR dinucleotide deletions in SWR (all 14 changes in exons 9-10), including one missense change (p.Phe360Ser); the 12 SNPs are known variants in other mouse strains, so none was unique to SWR; the two deletions were novel
+treatments: []
+presentation: []
+key_findings:
+- 'Model: female SWR inbred mice develop spontaneous granulosa cell tumours at puberty; the thesis states these tumours share histological, endocrinological and malignant features with juvenile-type granulosa cell tumours of infants and young girls. The Gct1 susceptibility locus on distal mouse Chr 4 was linked to tumour initiation in three earlier mapping crosses and is DHEA-responsive.'
+- 'Phenotypic mapping: six new recombinant subcongenic lines (Lines 4-11 to 4-16) were derived from the resistant Line 4-3 and tested after pubertal DHEA (8-week endpoint). Lines 4-11, 4-13 and 4-15 developed tumours at 27.3%, 18.4% and 17.6%; Lines 4-3, 4-12, 4-14 and 4-16 had none (P < 0.0026), narrowing Gct1 to a 2.6 Mb interval.'
+- Two new in-house SNP/SSLP markers, among them D4kns1 (a SNP amplicon that held 20 previously unreported SNPs), refined Gct1 further to 1.51 Mb with 43 annotated entities, of which 15 are protein-coding genes and 20 are pseudogenes; the distal end is repetitive and could not be resolved further.
+- Eleven of the candidate entities could be assayed by end-point PCR and all were expressed in the ovary of both tumour-susceptible SWR and resistant Line 4-T mice at 4 weeks, so none could be excluded.
+- Tnfrsf1b was given top priority because of its role in ovarian biology, but ovarian expression did not differ between SWR and Line 4-T or with DHEA treatment, and the Tnfrsf1b coding sequence carried no variant unique to SWR (one missense change, p.Phe360Ser, is a known variant in other strains). The author concludes Tnfrsf1b is not shown to be Gct1.
+- The mouse Gct1 interval is orthologous to human chromosome 1p36.22. Four known genes are conserved there (Dhrs3, Vps13d, Tnfrsf1b, Tnfrsf8); public microarray data cited in the thesis show them expressed in both mouse and human ovary and testis, with Dhrs3 and Tnfrsf1b much higher in mouse ovary than testis (23.85-fold and 8.59-fold). Dhrs3, Vps13d and Tnfrsf8 are named as remaining candidates.
+- The thesis states that genes known from human adult granulosa cell tumours (FOXL2, STK11) and from engineered mouse models (for example Ctnnb1, Inha) do not lie in the Gct1 region, so Gct1 is described as a novel susceptibility gene; its identity was not established.
+relevance_to_jgct: 'Preclinical mouse genetics only: narrows a candidate susceptibility locus (mouse distal Chr 4, orthologous to human 1p36.22) in the SWR model of juvenile-type granulosa cell tumour, with no human patient or tumour data and no identified gene.'
+conflicts_with: []
+overlaps_with:
+- doi-10.48336_pcjq-ez91
+superseded_by: null
+retracted: false
+notes: MSc (Medicine) thesis, Memorial University of Newfoundland, July 2011; supervisor Dr Ann Dorward; committee Dr Sevtap Savas and Dr Laura Gillespie. No human patients or tumours were studied; the human 1p36.22 comparison uses public microarray and literature only. The phenotype-driven mapping was later published (per the 2023 PhD thesis of the same author) as Smith et al., Mammalian Genome 24(1-2):63-71, 2013 (ledger pmid:23179634, status skipped, no record yet). Interval sizes are in NCBI m37 coordinates; the 2023 thesis converts the same work to GRCm38 (1.86 Mb). The extracted text has OCR errors in numerals and gene names (the PDF is a scan), so exact counts for each subcongenic line were taken from the Results text, not the garbled figure. Introductory and methods chapters were skimmed; results and discussion were read in full.
+review_status: draft
+reviewed_by: null
+reviewed_on: null

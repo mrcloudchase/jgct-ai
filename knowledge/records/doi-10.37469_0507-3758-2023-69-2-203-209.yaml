@@ -1,0 +1,42 @@
+source_id: 10.37469/0507-3758-2023-69-2-203-209
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.37469/0507-3758-2023-69-2-203-209
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://cyberleninka.ru/article/n/printsipy-sovremennoy-diagnostiki-granulezokletochnyh-opuholey-yaichnikov-obzor-literatury
+abstract_source: null
+language: ru
+pmid: null
+doi: 10.37469/0507-3758-2023-69-2-203-209
+pmcid: null
+title: Principles of modern diagnosis of granulosa cell tumors of the ovary (literature review)
+journal: Voprosy onkologii
+year: 2023
+first_author: Beyshembaev AM
+study_type: review
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations:
+- gene: FOXL2
+  alteration: c.402C>G (p.C134W)
+  frequency: drives 70-97% of adult-type granulosa cell tumors; stated as not characteristic of juvenile type
+  notes: secondhand statement citing the literature (ref. 6); no JGCT cohort given in this review
+treatments: []
+presentation: []
+key_findings:
+- Narrative review of English-language articles from the last five years (Scopus, Web of Science, PubMed) on granulosa cell tumors; it focuses on diagnosis (immunohistochemistry, liquid biopsy of circulating tumor cells and DNA, FOXL2 c.402C>G testing) and explicitly aims at recurrence risk of adult-type tumors.
+- 'Epidemiology (cited): juvenile-type granulosa cell tumors (JGCT) occur in 5% of cases in females under 30 years, with an average age of 13 years.'
+- 'Microscopy of JGCT (cited from ref. 9): sheets of cells interrupted by follicles of varying size containing eosinophilic or basophilic fluid; a homogeneous solid (afollicular) pattern may occur; Call-Exner bodies almost absent; abundant eosinophilic cytoplasm; euchromatic or hyperchromatic round nuclei without the characteristic grooves/inclusions.'
+- 'Differential diagnosis of JGCT: compared with adult-type, far fewer Call-Exner bodies, many luteinized cells, hyperchromatic round nuclei, high mitotic activity and irregular follicles; clear cell, undifferentiated and transitional cell carcinomas can mimic JGCT (pseudopapillary growth) but lack true follicles and inhibin and calretinin positivity.'
+- The review states the FOXL2 c.402C>G (C134W) mutation causes 70-97% of adult-type tumors and is not characteristic of other ovarian tumors including JGCT; all liquid-biopsy and genomic methods discussed are aimed at adult-type recurrence risk.
+relevance_to_jgct: Russian-language diagnostic review with short sections on JGCT histology, differential diagnosis and the absence of the FOXL2 C134W mutation, but mostly about adult-type tumors.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Language read: Russian (CyberLeninka HTML). Only two short subsections (JGCT microscopy and differential diagnosis) and one FOXL2 statement concern JGCT; all JGCT statements are second-hand. The FOXL2 range is printed ''7097 %'' in the OCR text (read as 70-97%). Adult-type material (immunohistochemistry panels, liquid biopsy, genomic studies, recurrence rates about 50%) is not extracted.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

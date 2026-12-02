@@ -2,34 +2,54 @@ source_id: '19819941'
 source_type: pmid
 source_tier: peer_reviewed
 source_url: https://pubmed.ncbi.nlm.nih.gov/19819941/
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://pubmed.ncbi.nlm.nih.gov/19819941/
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC2819741/
+abstract_source: null
 language: en
 pmid: '19819941'
 doi: 10.1210/en.2009-0644
-pmcid: null
+pmcid: PMC2819741
 title: Smad1-Smad5 ovarian conditional knockout mice develop a disease profile similar to the juvenile form of human granulosa cell tumors.
 journal: Endocrinology
 year: 2009
 first_author: Middlebrook BS
 study_type: genomic
-tumor_site: ovary
-n_jgct_patients: null
-age_range: null
-alterations: []
+tumor_site: both
+n_jgct_patients: 8
+age_range: 3 months to 15 years (mean 5.7 years)
+alterations:
+- gene: SMAD2/SMAD3
+  alteration: activation (nuclear phospho-SMAD2/3 immunostaining)
+  frequency: all human JGCT samples examined (5 ovarian, 2 testicular, 2 malignant implants from one patient)
+  notes: immunohistochemistry on archived samples; no sequencing
+- gene: CTNNB1 (beta-catenin)
+  alteration: no nuclear localization (membranous/cytoplasmic staining only)
+  frequency: all 9 human JGCT samples positive, none nuclear
+  notes: authors infer Wnt/beta-catenin activation does not play a critical role in JGCT; few cases
+- gene: AMH
+  alteration: expression by immunohistochemistry
+  frequency: 'ovarian JGCT: 3 of 5 low to background, 2 weak patchy; testicular JGCT (2) and the implants (2) highest'
+  notes: serum AMH also raised in the knockout mouse model
+- gene: SMAD1/SMAD5
+  alteration: conditional granulosa-cell deletion in mice (Amhr2-Cre) causes granulosa cell tumors
+  frequency: 100% penetrance in knockout mice
+  notes: mouse model; not tested in human tumors
 treatments: []
 presentation: []
 key_findings:
-- Conditional deletion of Smad1 and Smad5 in mouse granulosa cells produces metastatic granulosa cell tumors whose histology and hormone profile most resemble juvenile GCT; human JGCT samples expressed anti-Mullerian hormone and showed activation of TGF-beta/SMAD2/3 signaling but not Wnt/beta-catenin.
-- The authors propose that disruption of SMAD1/5 or activation of SMAD2/3 contributes to human JGCT.
-relevance_to_jgct: The Smad1/5 knockout mouse as a JGCT model; TGF-beta pathway active in human JGCT.
+- 'Smad1-Smad5 double conditional knockout (dKO) mice (Amhr2-Cre, granulosa cells): tumors by at least 8 weeks of age with full penetrance and, per the authors'' earlier work, about 80% peritoneal and lymphatic metastases by 8 months; in this study 9 controls and 9 dKO females were aged 8 months: all controls survived while only 33% of dKO survived to 32 weeks, with 50% survival at about 29 weeks (P<0.01).'
+- 'Histology of the dKO tumors resembles juvenile granulosa cell tumor (JGCT): no nuclear grooves, Call-Exner bodies rare to absent, brisk mitotic activity (mean 19.1 +/- 5.5 mitoses per 10 high-power fields, n=4) and phosphohistone H3 positivity; the authors cite a human JGCT mean of 7 per 10 HPF.'
+- 'Hormones in dKO mice: FSH strongly suppressed (2.7 +/- 0.4 vs 13.8 +/- 2.6 ng/ml, n=11 vs 22), LH and estradiol not significantly changed (estradiol 30.5 vs 19.6 pg/ml, P=0.101), inhibin A significantly raised (P<0.001), inhibin B raised but variable (P=0.07), serum AMH significantly raised (P=0.016). The authors'' comparison table lists the human JGCT profile as estradiol increased, FSH and LH very low, inhibin B increased, AMH increased.'
+- 'Human samples: nine archived JGCT specimens from Texas Children''s Hospital, five ovarian, two testicular and two malignant implants from a FIGO stage IIIB patient (a 14-year-old girl); patient ages 3 months to 15 years, mean 5.7 years. AMH immunostaining: of five ovarian JGCT, three low to background and two weak patchy (strongest in a 15-year-old); the two testicular JGCT (one from a 3-month-old infant) and both implants showed the highest AMH immunoreactivity.'
+- Beta-catenin immunostaining was positive in all nine human JGCT samples but only membranous or cytoplasmic, not nuclear; the lowest staining was in a 1-year-old with 'multiple tumor syndrome'. Phospho-SMAD2/3 showed readily detectable nuclear staining in all ovarian and testicular JGCT samples and the implants, indicating an active SMAD2/3 pathway; the same was seen in the dKO tumors and in Inha-null mouse tumors.
+- 'Conclusion of the authors: the Smad1-Smad5 dKO mouse is a suitable candidate model for JGCT; disruption of SMAD1/5 or activation of SMAD2/3 may contribute to human JGCT, with function unknown; the study is small and the human numbers few.'
+relevance_to_jgct: Experimental model of JGCT (Smad1/5 knockout mouse) plus first immunohistochemistry of SMAD2/3, beta-catenin and AMH in nine human ovarian and testicular JGCT samples.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: 'Upgraded 2026-12-02 from an abstract-only record to full text (PMC2819741). Patients: ''nine samples'' from eight patients, as two implant samples came from one stage IIIB patient; the text does not say whether that patient''s ovarian primary is among the five ovarian samples, so the patient count is inferred and not certain. Per-patient clinical data are not given (ages appear only in figure legends: 15, 14, 3 months, 2 years, 3 years, 1 year), so no patients block. Human JGCT samples come from a pediatric hospital tissue bank, diagnosis by hospital pathology; no molecular confirmation (for example FOXL2) reported. Mostly mouse data; mouse numbers small (n=4 to 11).'
 review_status: draft
 reviewed_by: null
 reviewed_on: null
