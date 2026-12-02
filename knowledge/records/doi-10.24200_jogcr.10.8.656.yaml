@@ -1,0 +1,72 @@
+source_id: 10.24200/jogcr.10.8.656
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.24200/jogcr.10.8.656
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://www.jogcr.com/article_721339_6a67c52d7c0a17836337f0353189fdd1.pdf
+abstract_source: null
+language: en
+pmid: null
+doi: 10.24200/jogcr.10.8.656
+pmcid: null
+title: 'Juvenile Granulosa Cell Tumor: Successful Pregnancy After Recurrent Mass'
+journal: Journal of Obstetrics, Gynecology and Cancer Research
+year: 2025
+first_author: El-Shafi M
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 26 years
+alterations: []
+treatments:
+- regimen: Laparoscopic right unilateral salpingo-oophorectomy with omental biopsy
+  setting: primary surgery, stage I (substage not given), fertility-sparing; no adjuvant therapy
+  n: 1
+  outcome: asymptomatic, normal menses; later pregnancies
+- regimen: Excision of a 2 cm omental mass found at the second caesarean section; chemotherapy declined/deferred; MRI surveillance
+  setting: recurrence
+  n: 1
+  outcome: 'MRI at 1 year: no residual mass, normal left ovary; third pregnancy a year later'
+presentation:
+- irregular menses and abdominal fullness for 6 months
+- 5 kg weight loss over 3 months
+- painless slowly enlarging right pelvic solid-cystic mass
+key_findings:
+- 'Case report from Dr. Soetomo General Hospital, Surabaya, Indonesia: a 26-year-old unmarried woman with 6 months of irregular menses and abdominal fullness, about 5 kg weight loss over 3 months with normal appetite, and a slowly enlarging painless right pelvic mass; no ascites or lymphadenopathy; no family history of malignancy.'
+- 'Transabdominal ultrasound: multilocular cystic right ovarian mass measuring 2.0 x 2.7 cm and 2.1 x 1.5 cm with hyperechoic wall parts; CA-125 normal; endometrial curettage not done because she was unmarried. MRI showed a well-defined mass without infiltration, supporting granulosa cell tumour (the sizes on ultrasound and the palpable mass are not reconciled).'
+- 'Laparoscopic right unilateral salpingo-oophorectomy with omental biopsy. Histopathology: JGCT with low mitotic activity, no vascular invasion; no IHC, mitotic count, FIGO substage or Call-Exner/nuclear-groove description is given (the discussion says stage I, no metastasis).'
+- Follow-up every 3 months for 2 years (examination and ultrasound); normal menses in the first year, then first pregnancy and caesarean at 39 weeks for oligohydramnios. Checks every 2 months from November 2019 to September 2022 (as printed), then a second pregnancy; at the second caesarean a 2 cm omental mass was found and removed and histology confirmed recurrent JGCT. After discussion with the team the patient did not receive chemotherapy because the mass was completely removed and there was no other metastasis. One year of MRI follow-up showed no residual mass and a normal left ovary, and a third pregnancy followed a year later (three pregnancies after the initial diagnosis).
+- 'Authors'' conclusion: close surveillance without chemotherapy may be safe for small, completely resected recurrences in stable patients and allows fertility; they cite literature saying 10-20% of stage I JGCT recur, mostly within 2 years, that pregnancy after JGCT does not raise recurrence risk, and that inhibin B or AMH can monitor disease (not measured in this case).'
+relevance_to_jgct: Adult-onset JGCT with an omental recurrence found incidentally at caesarean section, managed by excision alone, followed by three pregnancies; documents fertility-sparing surgery and no chemotherapy.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'New record 2026-12-02 (ledger item had been needs_full_text). Doubtful classification: a 26-year-old with a JGCT label based on histology only (low mitosis, no vascular invasion), with no immunohistochemistry or FOXL2 testing, so adult-type GCT is not excluded; the introduction calls Call-Exner follicles the main feature of JGCT, which is the adult pattern. The time of the recurrence relative to the primary operation is not stated (the abstract says it was found at the caesarean section, the text at the second caesarean; the discussion mentions the first-pregnancy caesarean allowing detection, which contradicts this). Total follow-up duration, tumour markers, initial tumour size at surgery, and capsule status are not reported; the dates ''November 2019 - September 2022'' are the only calendar anchors. No AMH/inhibin or hormonal levels reported.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 26
+  site: ovary
+  stage: I
+  stage_system: null
+  rupture: null
+  malignant_ascites: false
+  mitoses_per_10hpf: null
+  tumor_size_cm: 2.7
+  presentation:
+  - menstrual_change
+  - abdominal_mass_or_distension
+  syndrome: null
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: true
+  relapse_months: null
+  outcome: NED
+  follow_up_months: null
+  notes: omental recurrence 2 cm found at second caesarean, excised, no chemotherapy; MRI 1 year later no residual; three pregnancies; stage given as 'stage I' in discussion without substage

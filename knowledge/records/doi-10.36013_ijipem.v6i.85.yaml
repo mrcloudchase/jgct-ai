@@ -2,33 +2,44 @@ source_id: 10.36013/ijipem.v6i.85
 source_type: doi
 source_tier: other
 source_url: https://doi.org/10.36013/ijipem.v6i.85
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://doi.org/10.36013/ijipem.v6i.85
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://www.ijipem.com/index.php/ijipem/article/download/85/60
+abstract_source: null
 language: en
 pmid: null
 doi: 10.36013/ijipem.v6i.85
 pmcid: null
 title: A case of McCune Albright syndrome in the context of an ovarian mass and late development of café-au-lait macules
 journal: International Journal of Integrative Pediatrics and Environmental Medicine
-year: 2020
-first_author: Pungwe Prisca
+year: 2021
+first_author: Pungwe P
 study_type: case_report
 tumor_site: ovary
 n_jgct_patients: 0
 age_range: 3 years
 alterations: []
-treatments: []
-presentation: []
+treatments:
+- regimen: No oophorectomy; follow-up with orthopaedic surgery for fibrous dysplasia and endocrinology for precocious puberty
+  setting: McCune-Albright syndrome mistaken for possible JGCT (JGCT not confirmed)
+  n: 1
+  outcome: not stated beyond diagnosis
+presentation:
+- vaginal bleeding at 3 years
+- breast development (Tanner 3) with darkened areolae
+- low FSH, high estradiol
+- 4.1 x 2.8 cm right ovarian cyst on MRI
 key_findings:
-- A 3-year-old with vaginal bleeding, breast development, low FSH, high estradiol and a right ovarian cyst was suspected of JGCT and underwent oophorectomy; cafe-au-lait macules appeared months later and polyostotic fibrous dysplasia was found, establishing McCune-Albright syndrome, so the oophorectomy had been unnecessary.
-relevance_to_jgct: McCune-Albright syndrome mimicking JGCT; a cause of avoidable oophorectomy.
+- 'Case report from Texas Tech University Health Sciences Center, Amarillo, USA: a Caucasian girl aged 3 years presented with vaginal bleeding; at 5 months she had had vaginal bleeding, breast budding and a right ovarian cyst that shrank without a diagnosis, and at 12 months two fractures (right spiral tibia/fibula, left elbow). Height was at the 89th and weight at the 99th percentile; bilateral breast mounds with palpable tissue and darkened areolae (Tanner 3), blood at the introitus, no pubic or axillary hair, no foreign body.'
+- 'Labs: inhibin B normal (15.6 pg/mL), FSH low (0.030 mIU/mL), ultrasensitive oestradiol high (159.1 pg/mL). Pelvic MRI: 4.1 x 2.8 cm right ovarian cyst, which ''in the context of precocious puberty raised the suspicion for a juvenile granulosa cell tumor''. A follow-up MRI showed a smaller cyst (largest follicle 1 cm) with no solid enhancement or neoplastic feature, read as ovarian response to hormonal stimulation.'
+- Several months later small cafe-au-lait macules appeared on the chest and right buttock; bone age was 6 years 10 months and MRI/imaging showed multifocal polyostotic fibrous dysplasia of both femurs and the right tibia without impending fracture, establishing McCune-Albright syndrome (MAS). Management was monitoring only; the girl did not have an oophorectomy and no tumour was ever diagnosed.
+- The discussion warns that MAS cysts can be mistaken for granulosa cell tumour, citing a series (Nabhan 2007) in which of nine girls with MAS about half had salpingo-oophorectomy and the specimens showed benign cysts (average age 3.2 years), and further mistaken oophorectomy cases; it notes that cafe-au-lait spots may be absent in one third of MAS and may appear late, that recurrent bleeding from hormonally active cysts and fluid-filled cysts on ultrasound favour MAS over neoplasm, and that such cysts should not be managed surgically. It cites Hannon 2002 as finding no Gs-alpha or FSHR activating mutations in the juvenile and adult granulosa cell tumours studied, while MAS is caused by activating GNAS mutation.
+relevance_to_jgct: McCune-Albright syndrome mimicking JGCT in a girl with peripheral precocious puberty and an ovarian cyst; no tumour and no surgery; illustrates a diagnostic pitfall (avoidable oophorectomy in other reported cases).
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: 'Upgraded 2026-12-02 from the abstract record. CORRECTION: the abstract record''s statement that the girl underwent oophorectomy and that it was ''unnecessary'' is not supported by the full text; the case report states that no surgery was done (the unnecessary-oophorectomy examples are cited literature cases). No JGCT was diagnosed, so n_jgct_patients is 0 and no patients block is given; the source is relevant only as a JGCT mimic. The issue header reads ''V6, 2021'' (record year changed from 2020 to 2021); the DOI is 10.36013/ijipem.v6i.85. GNAS testing of the patient was not done or not reported. Statements on literature are second-hand.'
 review_status: draft
 reviewed_by: null
 reviewed_on: null

@@ -2,41 +2,69 @@ source_id: 10.30978/ujpe2025-4-43
 source_type: doi
 source_tier: peer_reviewed
 source_url: https://doi.org/10.30978/ujpe2025-4-43
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://doi.org/10.30978/ujpe2025-4-43
-language: en
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://ujpe.com.ua/article/download/349441/336817
+abstract_source: null
+language: uk
 pmid: null
 doi: 10.30978/ujpe2025-4-43
 pmcid: null
 title: 'Precocious puberty in children: a clinical case of juvenile granulosa  cell tumor of the ovary in a 4­year­old girl'
 journal: Ukrainian Journal of Pediatric Endocrinology
 year: 2025
-first_author: Shevchenko O.A.
+first_author: Shevchenko OA
 study_type: case_report
 tumor_site: ovary
 n_jgct_patients: 1
 age_range: 4 years 8 months
 alterations: []
 treatments:
-- regimen: Salpingo-oophorectomy
-  setting: peripheral precocious puberty from JGCT
+- regimen: Left salpingo-oophorectomy with tumour resection after a board of paediatric endocrinologist, surgeon and oncologist; no adjuvant therapy
+  setting: FIGO stage I JGCT with peripheral precocious puberty
   n: 1
-  outcome: Complete regression of pubertal signs; inhibin B initially elevated then fell rapidly
+  outcome: 'at 2 months: CT without lesions, clinical regression of puberty signs, oestradiol 31 pg/mL, inhibin B 55 pg/mL, AMH 0.2 ng/mL; marker follow-up planned for 5+ years'
 presentation:
-- thelarche
-- elevated estradiol with suppressed gonadotropins
-- large ovarian mass
+- breast enlargement (thelarche) noticed 1 year earlier, Tanner Ma2-3
+- rapid weight gain (8 kg in 6 months) and growth acceleration (7 cm in 6 months), height 125 cm (+3.85 SD)
+- advanced bone age (8 years)
+- 9 x 7 x 6 cm left ovarian mass on CT
+- oestradiol 92 pg/mL with LH under 0.3 and FSH 0.02 mIU/mL; inhibin B 562 pg/mL; AMH 21 ng/mL
 key_findings:
-- A girl of 4 years 8 months with thelarche, high estradiol, suppressed gonadotropins and a large ovarian mass had salpingo-oophorectomy; signs regressed and inhibin B, raised postoperatively, fell rapidly; follow-up used inhibin B, AMH and estradiol (Ukrainian journal).
-- The authors stress separating central from peripheral precocious puberty before treatment.
+- 'Case report from the National Specialized Children''s Hospital OHMATDYT, Kyiv (Ukrainian text translated): a girl aged 4 years 8 months brought by her mother for overweight and breast enlargement. She had gained weight rapidly from age 3 (8 kg in the last 6 months), grown 7 cm in 6 months, and had breast development noticed a year earlier but attributed to obesity. Family history: type 2 diabetes on the maternal side; parents 164 and 178 cm.'
+- 'Examination: height 125 cm (+3.85 SD), weight 42 kg, BMI 26.9 kg/m2 (above 97th centile), no cafe-au-lait spots, Tanner Ax1 P1 Ma2-3 Me1. Pelvic ultrasound showed uterus and ovaries of 9-year-old size; bone age 8 years. Labs: glucose, HbA1c, lipids and liver enzymes normal; insulin 19.7 uIU/mL, HOMA 4.03; TSH and fT4 normal; LH under 0.3 mIU/mL, FSH 0.02 mIU/mL; oestradiol 92 pg/mL (reference under 43.7); prolactin and 17-OH progesterone normal. Triptorelin stimulation test negative for central puberty (peak LH 2.37 IU/L, FSH 4.05 IU/L).'
+- 'Further work-up: inhibin B 562 pg/mL (reference 35-167), AMH 21 ng/mL (1.2-5.0), alpha-fetoprotein 12 mIU/mL (reference printed as ''>10''). CT of abdomen and pelvis: uterus enlarged to 6 cm3 and a large 9 x 7 x 6 cm left mass of ovarian origin with marked mass effect. Clinical diagnosis: peripheral precocious puberty from a juvenile ovarian tumour, endocrine gigantism, primary (alimentary) obesity; ultrasound had not shown the large deep mass, which the authors use to argue that CT or MRI is needed when ultrasound is normal in suspected hormone-secreting tumours.'
+- 'Surgery at the Ukrainian endocrine surgery centre: left salpingo-oophorectomy with tumour resection; pathology confirmed granulosa cell tumour of the ovary, FIGO stage 1. The case section does not give the pathology details (juvenile features, mitoses, IHC, capsule status), nor the extent of staging.'
+- 'Two months later: control CT showed no ovarian lesions; clinical regression of pubertal signs; oestradiol 31 pg/mL, inhibin B 55 pg/mL (normal), AMH 0.2 ng/mL (below the reference). Recommended follow-up: inhibin B and AMH every 2-3 months for 2 years, every 4-6 months for 3 years, then yearly, plus growth chart, bone age and secondary sexual characteristics until true puberty; diet and exercise advice for obesity.'
+- The introduction restates general figures (GCT about 8% of paediatric stromal tumours, juvenile type 5% of GCT and under 10% in infants, average size 12 cm, stage I with 90-100% five-year survival, chemotherapy only for late stages or recurrences) from cited sources.
 relevance_to_jgct: Typical prepubertal presentation with inhibin B, AMH and estradiol used as markers after surgery.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: 'Upgraded 2026-12-02 from the abstract record. CORRECTION: the abstract record stated that inhibin B was ''raised postoperatively then fell''; the full text shows inhibin B was 562 pg/mL before surgery (the abstract''s wording is ambiguous) and 55 pg/mL (normal) at 2 months. Doubtful or unstated: the histological type is given only as ''granulosa cell tumour, FIGO 1'' in the case section, so the ''juvenile'' label rests on the clinical presentation and the title; no immunohistochemistry or mitotic count; FIGO substage, rupture and ascites not stated; follow-up reported is only 2 months. AFP unit and reference (''12 mIU/mL, >10'') are printed unclearly. The concurrent obesity and insulin resistance are confounders for the growth acceleration. Age 4 years 8 months recorded as 4.67.'
 review_status: draft
 reviewed_by: null
 reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 4.67
+  site: ovary
+  stage: I
+  stage_system: FIGO
+  rupture: null
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: 9
+  presentation:
+  - precocious_puberty
+  - abdominal_mass_or_distension
+  syndrome: null
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: false
+  outcome: NED
+  follow_up_months: 2
+  notes: presentation was thelarche with accelerated growth; mass found only on CT (9 x 7 x 6 cm); stage 'FIGO 1' substage not given; chemotherapy not given (the authors state early-stage tumours need no adjuvant therapy); follow-up 2 months (CT clear, markers normal)

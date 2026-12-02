@@ -2,10 +2,10 @@ source_id: 10.7860/jcdr/2020/45128.13955
 source_type: doi
 source_tier: peer_reviewed
 source_url: https://doi.org/10.7860/jcdr/2020/45128.13955
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://doi.org/10.7860/jcdr/2020/45128.13955
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://doi.org/10.7860/jcdr/2020/45128.13955
+abstract_source: null
 language: en
 pmid: null
 doi: 10.7860/jcdr/2020/45128.13955
@@ -13,29 +13,45 @@ pmcid: null
 title: Juvenile Granulosa Cell Tumour of Ovary in Young Females- A Clinico-pathological Evaluation of 11 Patients
 journal: JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH
 year: 2020
-first_author: Hatwal Deepa
+first_author: Hatwal D
 study_type: case_series
 tumor_site: ovary
 n_jgct_patients: 11
 age_range: 5-13 years
 alterations: []
 treatments:
-- regimen: Resection of the ovarian mass
-  setting: 11 girls with JGCT and precocious puberty, India, 2017-2020
-  n: 11
-  outcome: Not stated beyond early stage at presentation
+- regimen: Unilateral salpingo-oophorectomy
+  setting: FIGO stage IA (7 patients)
+  n: 7
+  outcome: no recurrence reported
+- regimen: Unilateral salpingo-oophorectomy followed by radiotherapy and chemotherapy (regimen not named)
+  setting: FIGO stage IC (3 patients)
+  n: 3
+  outcome: no recurrence reported
+- regimen: Total abdominal radical hysterectomy with bilateral salpingo-oophorectomy
+  setting: FIGO stage IIC (1 patient)
+  n: 1
+  outcome: no recurrence reported
 presentation:
-- precocious puberty (all 11)
-- elevated estradiol with low LH and FSH
+- 'precocious pseudopuberty: breast enlargement, intermittent vaginal bleeding (all 11 presented with precocious puberty per abstract)'
+- abdominal pain
+- abdominal distension due to ascites (3)
+- acute abdomen (1)
+- multiseptated cystic ovarian mass with solid component on ultrasound
+- raised serum inhibin and oestradiol with suppressed LH/FSH
 key_findings:
-- 'A prospective three-center Indian series (April 2017 to March 2020) of 11 girls aged 5 to 13 with JGCT presenting with precocious puberty: 7 aged 5 to 8, 3 aged 9 to 12, 1 aged 13; all had elevated estradiol with low LH and FSH, raised T3 with normal TSH and T4, and histology confirmed by immunohistochemistry; most presented at an early stage.'
-- All underwent resection of the ovarian mass; surgery is described as the primary treatment.
+- 'Prospective series from three tertiary teaching hospitals in Uttarakhand and Uttar Pradesh, India (VCSGG Srinagar Garhwal, Doon Medical College Dehradun, Rohilkhand Medical College Bareilly), April 2017 to March 2020: 11 girls with ovarian JGCT. Age groups: 5-8 years 7, 9-12 years 3, 13 years or older 1 (abstract: 5-13 years). Presenting symptoms: breast enlargement, intermittent vaginal bleeding, abdominal pain for some months with development of secondary sexual features; ascites with abdominal distension in 3, acute abdomen in 1. Tumour on the right in 8 and the left in 3.'
+- 'Labs (Table 2): oestradiol 170-221 pmol/L (normal under 36), LH under 0.3 IU/L and FSH under 0.4 IU/L (both low), T3 90-112 pmol/L (raised; normal 3-6, units as printed), T4 and TSH normal; serum inhibin raised in all 11; bHCG, AFP, CA-125, CEA and CA19-9 normal. Ultrasound in all: multiseptated cystic ovarian mass with solid component, normal endometrial and myometrial echo; chest CT and bone scan unremarkable.'
+- 'Stage (FIGO 2014, as stated in Results): 7 IA, 3 IC, 1 IIC. Treatment: IA, unilateral salpingo-oophorectomy; IC, unilateral salpingo-oophorectomy plus radiotherapy and chemotherapy (regimens not given); IIC, total abdominal radical hysterectomy with bilateral salpingo-oophorectomy. The Methods instead say fertility-sparing surgery in 10 and radical surgery in 1 girl diagnosed later. Median tumour diameter 7.5 cm (range 4-16); tumours resected completely, no omental tumour; no recurrence noted in any patient.'
+- 'Pathology: smooth surface with prominent vessels; predominantly cystic multiloculated tumours with clear yellow fluid and papillary projections in most; sheets of ovoid and polygonal pale eosinophilic to clear cells; irregular cystic follicles in 3 of 11 and granulosa-like proliferation in ovarian stroma in 8. IHC in all cases: vimentin, inhibin and CD99 positive; pan-cytokeratin and low-molecular-weight cytokeratin negative. No mitotic counts, FOXL2, or Ki-67 are reported for the patients.'
+- 'Outcome statements: ''follow-up showed improvement and response to treatment''; after treatment breast size regressed and oestradiol and inhibin fell; one girl with advanced bone age and accelerated growth had gait disturbance and orthopaedic review. The paper also states a ''five-year survival rate'' of 80-90% for stages IA and IC and 70% for IIC, which cannot come from a 3-year study with its own patients and is probably a literature figure; the follow-up duration is not given.'
+- 'Discussion material (general literature): JGCT 0.1% of ovarian tumours and 4-5% of GCT in children, mean age 13 years, high mitotic index, FOXL2/TGF-beta/PI3K-AKT pathways, late recurrence, no standard adjuvant protocol. Authors conclude histology with IHC is essential and early-stage diagnosis gives a favourable prognosis.'
 relevance_to_jgct: An 11-patient pediatric series with uniform precocious-puberty presentation and hormone profile.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: 'Upgraded 2026-12-02 from the abstract record. Full text read. Internal inconsistencies: (1) Methods say fertility-sparing surgery in 10 and one radical operation, consistent with 10 unilateral operations plus 1 radical; Discussion says ''eight cases (6 in stage Ia and 2 in stage Ic) were stage I'', contradicting 7 IA + 3 IC in Results. (2) Stage IC treated with radiotherapy and chemotherapy in children, with no regimen or doses given. (3) The 80-90% and 70% five-year survival figures are unsupported by the 3-year study window. (4) The abstract lists ''T3 raised'' with normal TSH/T4 without discussion. (5) Rupture status and reasons for IC (capsule rupture vs surface involvement) not stated. No per-patient table, so no patients block is given and aggregate counts must not be treated as individual data; follow-up duration, adjuvant details and ages of each girl are not stated.'
 review_status: draft
 reviewed_by: null
 reviewed_on: null

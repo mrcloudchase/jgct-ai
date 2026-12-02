@@ -2,11 +2,11 @@ source_id: 10.5222/jtaps.2012.089
 source_type: doi
 source_tier: peer_reviewed
 source_url: https://doi.org/10.5222/jtaps.2012.089
-retrieved_on: '2026-11-01'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: http://doi.org/10.5222/jtaps.2012.089
-language: en
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://journalpedsurg.org/full-text-pdf/376/tur
+abstract_source: null
+language: tr
 pmid: null
 doi: 10.5222/jtaps.2012.089
 pmcid: null
@@ -17,30 +17,58 @@ first_author: Taşkınlar H
 study_type: case_report
 tumor_site: testis
 n_jgct_patients: 1
-age_range: infancy
-alterations: []
-treatments: []
+age_range: 3 months
+alterations:
+- gene: CD99
+  alteration: immunohistochemistry strongly positive (membranous and cytoplasmic)
+  frequency: 1 of 1
+  notes: null
+- gene: inhibin
+  alteration: immunohistochemistry strongly positive
+  frequency: 1 of 1
+  notes: null
+treatments:
+- regimen: High inguinal left orchiectomy (spermatic cord 4 cm) after a paediatric oncology board decision; no further treatment described
+  setting: testicular JGCT in a 3-month-old; testis-sparing surgery rejected because the tumour could not be separated from the testis
+  n: 1
+  outcome: no problems early postoperatively; followed 1 year with paediatric oncology without problems
 presentation:
-- scrotal swelling (the abstract says testicular tumors in infancy should be considered in the differential diagnosis of scrotal swellings)
+- painless left hemiscrotal swelling noticed by the mother at 3 months, about 2 x 3 cm and hard
+- 24 x 15 mm hypoechoic solid lesion with cystic areas on ultrasound
+- AFP 21 IU/mL (reference 0-11.3), hCG under 2 mIU/mL
 key_findings:
-- The authors (Mersin University, Turkey) present one infant with juvenile granulosa cell tumor of the testis.
-- The abstract states that testicular tumors in infancy are rarely seen and should be considered in the differential diagnosis of scrotal swellings.
-- The abstract states that juvenile granulosa cell tumor of the testis is a rare tumor of prepubertal children, considered a benign neoplasm that can be cured with orchiectomy (general statement, not a result for this patient).
-- The abstract gives no age, size, marker, stage, treatment or follow-up details for the infant.
+- 'Case report from the Paediatric Surgery and Pathology departments of Mersin University, Turkey (Turkish text translated): a 3-month-old boy with a normal prenatal course was referred after a routine examination found a hard, painless 2 x 3 cm swelling of the left hemiscrotum in which the testis could not be felt separately; the right testis was normal, there were no external genital anomalies. (The first sentence of the case section says ''right testis'' swelling, which contradicts the rest of the text and the left-sided orchiectomy.)'
+- 'Ultrasound: a hypoechoic solid lesion with cystic areas, 24 x 15 mm, in the lower part of the left testis with indistinct borders from the testis. Markers: hCG under 2 mIU/mL, AFP 21 IU/mL (reference 0-11.3), about twice normal, which suggested teratoma preoperatively; the authors note that AFP is unreliable in the first 6 months.'
+- 'After discussion in the paediatric oncology board, a left high inguinal orchiectomy was done. Gross: testis with 4 cm of cord and a 2 cm tan mass with multicystic spaces, not clearly separable from testicular parenchyma. Microscopy: uniform cords of cells with oval nuclei, wide cytoplasm and rare mitoses; immunohistochemistry strongly positive for CD99 and inhibin. Reported as juvenile granulosa cell tumour. Stage and mitotic count are not given.'
+- Testis-sparing surgery was not chosen because the multicystic mass almost entirely replaced the testis on ultrasound and at surgery. The patient had no early postoperative problem and was followed without problems for 1 year with the paediatric oncology clinic (no marker or imaging results are given).
+- 'Authors'' review points (from cited literature, not data from this case): JGCT is the most frequent testicular tumour in infants under 6 months (also called the commonest neoplasm of infancy), is usually painless, benign and curable by inguinal orchiectomy, is associated with Y-chromosome disorders and ambiguous genitalia in some, has been diagnosed prenatally, and testis-sparing surgery can be considered for small, well-defined lesions with normal AFP and benign frozen section.'
 relevance_to_jgct: Abstract-only record of an infant testicular JGCT case report from Turkey; no patient-level detail is available without the full text.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Abstract page only (the cached page is the journal landing page with the abstract; the PDF was not available). Pages 089-091. Abstract title spells 'infacy' as printed. Replace with a full-text record if the PDF becomes readable.
+notes: 'Upgraded 2026-12-02 from the abstract record. Turkish full text translated; the PDF text layer was clean. The abstract record''s note that the PDF was unavailable is now resolved. The received/accepted dates in the footer (2013/2014) post-date the issue year (2012). Not stated: laterality inconsistency (see key findings), karyotype, chromosomal studies, stage, whether AFP normalised after surgery, and what the 1-year follow-up included. Age is given as 3 months (0.25 years).'
 review_status: draft
 reviewed_by: null
 reviewed_on: null
 patients:
 - id: '1'
   sex: M
-  age_years: null
+  age_years: 0.25
   site: testis
   stage: null
-  outcome: unknown
-  notes: infant; treatment and follow-up not stated in the abstract
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: 2.4
+  presentation:
+  - scrotal_mass
+  syndrome: null
+  surgery: orchiectomy
+  chemotherapy: null
+  chemo_setting: null
+  relapse: false
+  outcome: NED
+  follow_up_months: 12
+  notes: size 24 x 15 mm on ultrasound, 2 cm gross; AFP 21 IU/mL (about 2x upper limit); CD99 and inhibin positive; no additional treatment described; laterality inconsistent in text
