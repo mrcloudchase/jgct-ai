@@ -1,0 +1,64 @@
+source_id: 10.11164/jjsps.20.5_1070_3
+source_type: doi
+source_tier: conference_abstract
+source_url: https://doi.org/10.11164/jjsps.20.5_1070_3
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://www.jstage.jst.go.jp/article/jjsps/20/5/20_KJ00003307263/_pdf/-char/ja
+abstract_source: null
+language: ja
+pmid: null
+doi: 10.11164/jjsps.20.5_1070_3
+pmcid: null
+title: 若年性卵巣顆粒膜細胞膜の1治験例 (A treated case of juvenile ovarian granulosa cell tumour)
+journal: Journal of the Japanese Society of Pediatric Surgeons 20(5):1070 (19th Kinki regional meeting)
+year: 1984
+first_author: Takano H
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 4 years
+alterations: []
+treatments:
+- regimen: Tumour resection
+  setting: primary surgery
+  n: 1
+  outcome: blood estrogen fell rapidly after surgery with withdrawal bleeding
+presentation:
+- abdominal mass that grew rapidly over about 2 weeks
+- breast enlargement and genital discharge
+- high blood estrogen
+key_findings:
+- 'Meeting abstract from Osaka University paediatric surgery: a 4-year-old girl admitted with an abdominal mass that had grown rapidly over about two weeks, with breast enlargement and genital discharge.'
+- 'Investigations pointed to a right ovarian tumour with high blood estrogen; granulosa cell tumour was diagnosed preoperatively and the tumour resected. It was solid, 23 x 16 x 12 cm and weighed about 1,615 g. Histology: juvenile granulosa cell tumour.'
+- Blood estrogen fell sharply after surgery, with withdrawal bleeding.
+- The authors state that most JGCT occur before 20, the prognosis is relatively good, about 30 cases had been reported by then, and treatment must consider future endocrine, sexual and reproductive function.
+relevance_to_jgct: Early (1984) Japanese report of a giant estrogen-producing JGCT in a 4-year-old.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Complete meeting abstract read from the J-STAGE PDF (OCR text layer with errors). The title prints 顆粒膜細胞膜 for 顆粒膜細胞腫. The weight is OCR'd as '1，6159', read as 1,615 g. Stage, laterality of surgery beyond 'right ovary' and follow-up are not stated.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- sex: F
+  site: ovary
+  stage: null
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  tumor_size_cm: 23
+  presentation:
+  - precocious_puberty
+  - abdominal_mass_or_distension
+  surgery: other
+  chemotherapy: null
+  chemo_setting: null
+  relapse: null
+  outcome: unknown
+  follow_up_months: null
+  notes: '''tumour resection'' of right ovarian tumour; 1,615 g'
+  id: '1'
+  age_years: 4

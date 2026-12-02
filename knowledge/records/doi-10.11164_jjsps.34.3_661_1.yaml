@@ -1,0 +1,65 @@
+source_id: 10.11164/jjsps.34.3_661_1
+source_type: doi
+source_tier: conference_abstract
+source_url: https://doi.org/10.11164/jjsps.34.3_661_1
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://www.jstage.jst.go.jp/article/jjsps/34/3/34_KJ00000879861/_pdf/-char/ja
+abstract_source: null
+language: ja
+pmid: null
+doi: 10.11164/jjsps.34.3_661_1
+pmcid: null
+title: 左子宮動脈が主栄養動脈であった、右卵巣原発顆粒膜細胞腫の一例 (Right ovarian granulosa cell tumour fed mainly by the left uterine artery)
+journal: Journal of the Japanese Society of Pediatric Surgeons 34(3):661 (abstract E48)
+year: 1998
+first_author: Ota Nishinouchi Hospital pediatric surgery
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 9 years
+alterations: []
+treatments:
+- regimen: Right salpingo-oophorectomy (tumour 1,560 g)
+  setting: stage I, no chemotherapy
+  n: 1
+  outcome: discharged day 12; in outpatient follow-up
+presentation:
+- 17 x 16 cm abdominal mass found during a visit for gastroenteritis
+- CA125 62.7 U/mL; estrogen and testosterone normal
+- very vascular 21 x 13 x 11 cm pelvic tumour mistaken for rhabdomyosarcoma
+key_findings:
+- 'Abstract from Ota Nishinouchi Hospital paediatric surgery (Koriyama): a 9-year-old girl whose large abdominal mass was found in December 1997 when she saw a doctor for gastroenteritis; a firm, slightly mobile 17 x 16 cm lower abdominal mass.'
+- Moderately raised transaminases and gamma-GTP, LDH 372 U/L; CA125 62.7 U/mL and NSE slightly raised; CEA, AFP, hCG, estrogen and testosterone normal.
+- 'CT and MRI: a 21 x 13 x 11 cm solid tumour with necrosis, without calcification or nodes, rising from the pelvis to L2. Angiography: a very vascular tumour fed mainly by the left uterine artery, with the inferior mesenteric, lumbar and iliolumbar arteries; marked dilatation of the right ovarian vein. Pelvic rhabdomyosarcoma was suspected.'
+- 'At surgery the tumour arose from the right ovary, without nodal metastasis or invasion; right salpingo-oophorectomy; 1,560 g. Histology: tumour cells with eosinophilic cytoplasm in cords and small nests with scattered mitoses; diagnosed juvenile granulosa cell tumour, low grade. Stage I; no chemotherapy.'
+- The authors note preoperative angiography was very useful for vessel control.
+relevance_to_jgct: Hormonally silent giant pediatric JGCT mimicking pelvic rhabdomyosarcoma, with angiographic findings (1998 Japanese meeting abstract).
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Complete meeting abstract read from the J-STAGE PDF (OCR text layer). The title says only 'granulosa cell tumour'; the pathology paragraph diagnoses juvenile granulosa cell tumour, low grade. The author names did not survive OCR in readable form; first_author holds the institution. Follow-up length is not stated.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- sex: F
+  site: ovary
+  stage: I
+  stage_system: FIGO (pre-2014)
+  rupture: null
+  malignant_ascites: null
+  tumor_size_cm: 21
+  presentation:
+  - abdominal_mass_or_distension
+  - incidental
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: null
+  outcome: unknown
+  follow_up_months: null
+  notes: hormonally silent; CA125 62.7
+  id: '1'
+  age_years: 9

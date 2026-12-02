@@ -1,0 +1,37 @@
+source_id: 3d87f4ef891a
+source_type: url
+source_tier: other
+source_url: https://cyberleninka.ru/article/n/protokoly-zasedaniy-moskovskogo-onkologicheskogo-obschestva-445-459
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://cyberleninka.ru/article/n/protokoly-zasedaniy-moskovskogo-onkologicheskogo-obschestva-445-459
+abstract_source: null
+language: ru
+pmid: null
+doi: null
+pmcid: null
+title: Clinicomorphological features of ovarian granulosa cell tumors (report at Moscow Oncology Society meeting no. 451, 20 October 1998)
+journal: Vestnik RONTs im. N.N. Blokhina RAMN (Protocols of meetings of the Moscow Oncology Society nos. 445-459)
+year: 2002
+first_author: Anurova OA
+study_type: other
+tumor_site: ovary
+n_jgct_patients: 72
+age_range: 6 months to 80 years (all granulosa cell tumors, both types)
+alterations: []
+treatments: []
+presentation: []
+key_findings:
+- Report to the Moscow Oncology Society (Blokhin center) analysing clinical course by morphology in 201 adult-type and 72 juvenile-type (JGCT) granulosa cell tumors, 1963-1997; patient age 6 months to 80 years (range given for all patients together). Operative and consultation material was studied by light and electron microscopy and flow cytometry.
+- 'Three degrees of differentiation were defined for adult-type tumors (well, intermediate, poorly differentiated). Signs of malignancy indicating a worse prognosis in both adult-type and juvenile tumors: marked mitotic activity (more than 16 mitoses per 10 fields at x400), necrosis in more than 50%, vascular invasion and marked cell atypia.'
+- 'Flow cytometry of primary granulosa cell tumors: 37% diploid and 63% aneuploid (aneuploid mainly the poorly differentiated adult-type). With aneuploidy in a primary adult-type tumor, recurrences and metastases occurred in 99%; in contrast, despite an aneuploid clone in JGCT, recurrences and metastases did not occur in 96%.'
+- The authors conclude the prognosis of adult-type is unfavorable and that of JGCT favorable, with correlation of morphological and clinical data.
+relevance_to_jgct: Conference-report data on 72 juvenile-type granulosa cell tumors from the Blokhin center, notably that aneuploidy was not associated with relapse in JGCT.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Language read: Russian (CyberLeninka HTML). This is a short meeting report (about one page) within the published minutes of the Moscow Oncology Society (meeting no. 451, 20 October 1998; protocols 445-459 published in Vestnik RONTs 2002;13(3)); only this report is JGCT-related, a second report at the same meeting on pediatric ovarian tumors (germ cell tumors up to 82%, sex cord-stromal tumors 9%) has no JGCT-specific data. The report does not say whether the 96% ''no recurrence'' refers to aneuploid JGCT only or all JGCT, nor give stages, ages per type or treatment. The 72 JGCT are very probably a superset or overlap of the later Blokhin series (59 JGCT, 1964-2001) but this is not stated; do not add counts.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

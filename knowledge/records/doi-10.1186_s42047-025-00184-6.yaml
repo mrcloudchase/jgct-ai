@@ -2,10 +2,10 @@ source_id: 10.1186/s42047-025-00184-6
 source_type: doi
 source_tier: peer_reviewed
 source_url: https://doi.org/10.1186/s42047-025-00184-6
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://doi.org/10.1186/s42047-025-00184-6
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://surgexppathol.biomedcentral.com/counter/pdf/10.1186/s42047-025-00184-6
+abstract_source: null
 language: en
 pmid: null
 doi: 10.1186/s42047-025-00184-6
@@ -13,22 +13,27 @@ pmcid: null
 title: 'The many faces of ovarian sex cord stromal tumors: a clinicopathological analysis at a tertiary cancer center in North India'
 journal: Surgical and Experimental Pathology
 year: 2025
-first_author: Chowdhury Zachariah
+first_author: Chowdhury Z
 study_type: case_series
 tumor_site: ovary
-n_jgct_patients: null
+n_jgct_patients: 2
 age_range: null
 alterations: []
 treatments: []
 presentation: []
 key_findings:
-- 'Thirty-five ovarian sex cord-stromal tumors at a North Indian cancer center (2019 to 2023), 11.4% in children or adolescents: adult granulosa cell tumor commonest, then fibroma, Sertoli-Leydig, juvenile granulosa cell and steroid cell tumors; 57.7% stage I; 5-year survival 95.5% over a median 36 months.'
+- 'Retrospective single-centre study (Oncopathology, tertiary cancer centre in North India, July 2019 to June 2023): 35 ovarian sex cord-stromal tumours (OSCST) among 1,236 ovarian tumours (2.8%). 31 patients (88.6%) were adults and 4 (11.4%) were 0-18 years; age range 9-80 years, median 34 years in the text (Table 1 prints 32), mean 40.6 +/- 19.4. Slides were reviewed and IHC read; clinical data came from records and telephone contact.'
+- 'Histotypes: adult granulosa cell tumour 17, fibroma 6, Sertoli-Leydig 4, JGCT 2 (5.71% of OSCST), steroid cell tumour 2, one each thecoma, sex cord tumour with annular tubules, microcystic stromal tumour and SCST not otherwise specified.'
+- 'JGCT specifics (all that the article gives for the 2 cases): both had round/polygonal-epithelioid cells, one with mild to moderate and one with marked atypia (Table 3); IHC: inhibin positive 2/2, SF-1 positive 1/2, AE1/AE3 positive 1/2, WT-1 negative in the one tested (0/1); Ki-67 below 10% in one and 10% or more in the other. Serum inhibin (A or B) was elevated in one juvenile-type tumour (4 patients had inhibin measured; 3 elevated: two adult-type, one juvenile-type). JGCTs are shown in the stage chart (Fig. 2, no numbers in the text) and the paper does not give age, stage, treatment, or outcome of the two JGCT patients. Differentials listed for JGCT: immature teratoma, small cell carcinoma, yolk sac tumour, paraganglioma.'
+- 'Whole-series results: abdominal pain 65.7%, distension/mass 42.8%, precocious puberty/virilisation in 2 (Table 1; text says virilisation/hirsutism in only one steroid cell tumour). Mean tumour diameter 11 cm (2.3-22); bilateral ovarian involvement 42.8%; radiological metastasis 34% (omentum/peritoneum most often); CA125 raised in 15 of 30 tested; ascitic or peritoneal fluid positive in 7 of 22. Of 26 malignant-behaving OSCST (adult GCT, SLCT, JGCT, steroid cell, NOS) 15 (57.7%) were FIGO stage I and 11 (42.3%) stage III-IV. Progression was 11.1% in stage I, 66.7% in stage III and 22.2% in stage IV (p = 0.003); mitoses, atypia, necrosis and Ki-67 were not significantly associated with stage or progression.'
+- 'Treatment and survival (whole series): fertility-sparing surgery in 60.7%; chemotherapy in 10 of 35 (28.6%; bleomycin, etoposide, platinum, paclitaxel regimens), neoadjuvant in 2; median follow-up about 36 months (IQR 22.4-52.6; range 2.5-67.9), only one death, overall 5-year survival 95.5 +/- 4.4%, mean survival 66.2 months. These are not JGCT-specific.'
+- The discussion states that JGCT and SLCT frequently carry DICER1 mutations (citing Lim 2018 and de Kock 2017); no molecular testing was done in this study.
 relevance_to_jgct: JGCT among a mixed Indian SCST series; number not stated in the abstract.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: 'Upgraded 2026-12-02 from the abstract record. Full open-access article read. Only 2 JGCT cases, with no per-patient age, stage, treatment or outcome in the text (Fig. 2 and tables give distribution only), so no patients block is given and the series-level survival and stage figures must not be attributed to JGCT. Internal inconsistencies: median age 34 (text) vs 32 (Table 1); precocious puberty/virilisation in 2 (Table 1) vs virilisation in one steroid cell tumour only (text); the DICER1 statement for JGCT is a literature claim not tested here and conflicts with the better-known pattern (DICER1 in Sertoli-Leydig tumours; JGCT drivers are AKT1/GNAS). Whether the two JGCT patients were children is not stated.'
 review_status: draft
 reviewed_by: null
 reviewed_on: null

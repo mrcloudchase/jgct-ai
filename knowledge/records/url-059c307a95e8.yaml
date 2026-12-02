@@ -1,0 +1,173 @@
+source_id: 059c307a95e8
+source_type: url
+source_tier: peer_reviewed
+source_url: https://cyberleninka.ru/article/n/o-hirurgicheskom-etape-lecheniya-granulezokletochnyh-opuholey-yaichnikov
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://cyberleninka.ru/article/n/o-hirurgicheskom-etape-lecheniya-granulezokletochnyh-opuholey-yaichnikov
+abstract_source: null
+language: ru
+pmid: null
+doi: null
+pmcid: null
+title: The surgical stage of treatment of ovarian granulosa cell tumors
+journal: Opukholi zhenskoi reproduktivnoi sistemy
+year: 2007
+first_author: Kerzhkovskaya NS
+study_type: cohort
+tumor_site: ovary
+n_jgct_patients: 59
+age_range: 5 months to 58 years (mean 9.2 +/- 1.2 years)
+alterations: []
+treatments:
+- regimen: unilateral adnexectomy alone
+  setting: primary surgery
+  n: 26
+  outcome: null
+- regimen: adnexectomy with omentum resection
+  setting: primary surgery
+  n: 12
+  outcome: null
+- regimen: adnexectomy, contralateral biopsy, omentum resection
+  setting: primary surgery
+  n: 5
+  outcome: null
+- regimen: adnexectomy with contralateral biopsy
+  setting: primary surgery
+  n: 4
+  outcome: null
+- regimen: ovarian resection
+  setting: primary surgery
+  n: 5
+  outcome: single stage I recurrence in the series occurred after resection
+- regimen: hysterectomy/supravaginal amputation with adnexa and omentum resection
+  setting: primary surgery
+  n: 3
+  outcome: null
+- regimen: hysterectomy/supravaginal amputation with adnexa
+  setting: primary surgery
+  n: 2
+  outcome: null
+- regimen: combined operations
+  setting: primary surgery
+  n: 2
+  outcome: null
+presentation: []
+key_findings:
+- 'Same single-center series as the companion drug-treatment paper (Blokhin Russian Cancer Research Center and Moscow City Clinical Hospital No. 40, 1964-2001): 174 granulosa cell tumor patients, 115 adult-type and 59 juvenile-type (JGCT); JGCT age 5 months to 58 years (mean 9.2 +/- 1.2); follow-up 11-224 months (mean 96.4 +/- 9.7).'
+- 'Primary operations in 59 JGCT: unilateral adnexectomy 26 (44%); adnexectomy + omentum resection 12 (20.3%); adnexectomy + contralateral ovarian biopsy + omentum resection 5 (8.5%); adnexectomy + contralateral biopsy 4 (6.8%); ovarian resection 5 (8.5%); hysterectomy or supravaginal amputation with adnexa + omentum resection 3 (5.1%); the same without omentum resection 2 (3.4%); combined operations 2 (3.4%). No repeat operation to radicalize was done in JGCT.'
+- In 55 (93.2%) of 59 the tumor was confined to one ovary; no lymph node involvement; 1 (1.7%) stage IIA with spread to the ipsilateral tube; 2 (3.4%; stages IIB and IIC) with the appendix involved; 1 (1.7%) with peritoneal dissemination and an unresected hematogenous metastasis to thigh soft tissue. The omentum was not metastatic in any of the 59.
+- Among stage IA and IC JGCT only one recurrence occurred, attributed to non-radical surgery (ovarian resection; stage IC, 26 months). All patients with extra-ovarian spread at primary surgery later had recurrence or continued growth, which the authors call the most unfavorable prognostic factor in JGCT.
+- In no recurrence after organ-sparing operations was the contralateral ovary, uterus or omentum involved; the authors therefore say the operation for advanced JGCT should be radical but guided by metastasis location and that pan-hysterectomy is unnecessary without uterine/contralateral involvement; they advise unilateral adnexectomy for early-stage JGCT, no omentum resection, and contralateral biopsy only if intactness is doubtful (with frozen section); bilateral JGCT is reported in no more than 2% in the literature.
+- Of the five relapsing patients (table 5), three had intact adnexa/uterus left in place at primary surgery; two relapses (IC and IIB) were cured by organ-sparing surgery and chemotherapy (alive without disease at 118 and 76 months), while the IIC patient with lung metastasis and hemorrhagic pleurisy refused drug treatment and died, and two others died of progression.
+relevance_to_jgct: Same 59-patient Blokhin JGCT series, detailing the extent of primary surgery, extra-ovarian spread and the surgical lessons for stage I versus advanced JGCT.
+conflicts_with: []
+overlaps_with:
+- url-4aefa4959ceb
+superseded_by: null
+retracted: false
+notes: 'Language read: Russian (CyberLeninka HTML). Overlaps the companion paper''s 59 JGCT patients (linked); do not add counts. The five relapsing patients are listed in table 5; ages are not given for them. The fifth patient''s stage is not legible in this OCR table; stage IV is taken from the companion paper''s text. The IIC patient: this paper says death from progression 24 months after surgery following a lung metastasis at 11 months and refusal of drug treatment; the companion paper''s table is garbled around this patient. Primary-operation percentages in the text sum to 100% of 59. Adult-type surgery data (115 patients, survival with/without residual tumor) are not extracted.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: R1
+  sex: F
+  age_years: null
+  site: ovary
+  stage: IC
+  stage_system: FIGO (pre-2014)
+  rupture: unknown
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: null
+  presentation: []
+  syndrome: null
+  surgery: other
+  chemotherapy: null
+  chemo_setting: null
+  relapse: true
+  relapse_months: 26
+  outcome: NED
+  follow_up_months: 118
+  notes: ovarian resection (non-radical) of left ovary; recurrence in the resected ovary; cured by adnexectomy and chemotherapy per the text
+- id: R2
+  sex: F
+  age_years: null
+  site: ovary
+  stage: IIA
+  stage_system: FIGO (pre-2014)
+  rupture: unknown
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: null
+  presentation: []
+  syndrome: null
+  surgery: radical
+  chemotherapy: null
+  chemo_setting: null
+  relapse: true
+  relapse_months: 33
+  outcome: DOD
+  follow_up_months: 55
+  notes: supravaginal amputation of uterus with appendages + omentum resection; left ovary and tube; recurrence in Douglas pouch / stump area; died of progression at 55 months
+- id: R3
+  sex: F
+  age_years: null
+  site: ovary
+  stage: IIB
+  stage_system: FIGO (pre-2014)
+  rupture: unknown
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: null
+  presentation: []
+  syndrome: null
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: null
+  chemo_setting: null
+  relapse: true
+  relapse_months: 23
+  outcome: NED
+  follow_up_months: 76
+  notes: right ovary and appendix involved; adnexectomy + appendectomy; recurrence on peritoneum at the site of removed adnexa; alive without disease at 76 months
+- id: R4
+  sex: F
+  age_years: null
+  site: ovary
+  stage: IIC
+  stage_system: FIGO (pre-2014)
+  rupture: unknown
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: null
+  presentation: []
+  syndrome: null
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: null
+  chemo_setting: null
+  relapse: true
+  relapse_months: 11
+  outcome: DOD
+  follow_up_months: 24
+  notes: right ovary and appendix involved; adnexectomy + omentum resection + appendectomy; recurrence in left lung with hemorrhagic pleurisy at 11 months; died at 24 months
+- id: R5
+  sex: F
+  age_years: null
+  site: ovary
+  stage: IV
+  stage_system: FIGO (pre-2014)
+  rupture: unknown
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: null
+  presentation: []
+  syndrome: null
+  surgery: radical
+  chemotherapy: null
+  chemo_setting: null
+  relapse: true
+  relapse_months: null
+  outcome: DOD
+  follow_up_months: 11
+  notes: left ovary, peritoneal dissemination, soft-tissue metastasis of left thigh; extirpation of uterus with adnexa + omentum resection; continued tumor growth (stump area, right adrenal, thigh); died at 11 months; stage taken from companion paper

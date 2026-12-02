@@ -1,0 +1,53 @@
+source_id: 4aefa4959ceb
+source_type: url
+source_tier: peer_reviewed
+source_url: https://cyberleninka.ru/article/n/o-posleoperatsionnom-lekarstvennom-lechenii-pri-granulezokletochnyh-opuholyah-yaichnikov
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://cyberleninka.ru/article/n/o-posleoperatsionnom-lekarstvennom-lechenii-pri-granulezokletochnyh-opuholyah-yaichnikov
+abstract_source: null
+language: ru
+pmid: null
+doi: null
+pmcid: null
+title: Postoperative drug treatment for ovarian granulosa cell tumors
+journal: Opukholi zhenskoi reproduktivnoi sistemy
+year: 2007
+first_author: Kerzhkovskaya NS
+study_type: cohort
+tumor_site: ovary
+n_jgct_patients: 59
+age_range: null
+alterations: []
+treatments:
+- regimen: surgery alone (no second-stage treatment)
+  setting: stage I after radical surgery
+  n: 27
+  outcome: no recurrences at mean follow-up 94 months
+- regimen: adjuvant chemotherapy
+  setting: stage I after radical surgery
+  n: 23
+  outcome: no recurrences at mean follow-up 94 months
+- regimen: postoperative chemotherapy (cyclophosphamide, thiotepa, VAC, CMFP, COP, EPICO, VAB-6, EP, CEP)
+  setting: all JGCT
+  n: 26
+  outcome: 1-7 courses, mean 3.3 +/- 0.4
+presentation: []
+key_findings:
+- 'Single-center series (Blokhin Russian Cancer Research Center and Moscow City Clinical Hospital No. 40, 1964-2001): 174 patients with granulosa cell tumors, 115 adult-type and 59 juvenile-type (JGCT); histology reviewed in the Blokhin pathology laboratory, FIGO staging. Follow-up for JGCT 11-224 months (mean 96.4 +/- 9.7).'
+- Of 59 JGCT patients, only 1 (1.7%) had residual tumor after surgery; 32 (54.2%) received no second-stage treatment, 1 (1.7%) radiotherapy, and 26 (44.1%) postoperative chemotherapy (cyclophosphamide or thiotepa alone, VAC, CMFP, COP, EPICO, VAB-6, EP, CEP); 1-7 courses, mean 3.3 +/- 0.4.
+- 'To address adjuvant chemotherapy in stage I, the authors selected JGCT stage I patients after radical surgery (at least unilateral adnexectomy): 50 (84.7%). Of them 27 (54.0%; stage IA 22, IC 5) had no postoperative drug treatment and 23 (46%; IA 17, IC 6) had adjuvant chemotherapy; no recurrence occurred in either group over mean follow-up 94 +/- 9.7 months, so the authors conclude surgery alone suffices without extra-ovarian spread.'
+- Four recurrences and one continued tumor growth occurred. Only one of the five patients had postoperative platinum-containing chemotherapy (VAB-6); the others with extra-ovarian spread received cyclophosphamide or thiotepa alone or external pelvic radiotherapy.
+- 'Treatment of recurrence: one patient (recurrence in the resected ovary after non-radical resection) had adnexectomy and 3 courses cyclophosphamide + etoposide + vincristine and was alive without disease at 118 months; one stage IIB patient had pelvic radiotherapy 60 Gy with stabilization, then 7 courses of chemotherapy with complete regression and was alive without disease at 76 months; one stage IIC patient refused further treatment; one stage IIA patient had partial regression after cisplatin-based and then vincristine + lomustine + methotrexate chemotherapy followed by progression and death; the stage IV patient (continued growth, peritoneal dissemination, thigh soft-tissue metastasis) had 2 courses of cyclophosphamide and died of progression at 11 months.'
+- The authors state that no priority drug regimen can be named for extra-ovarian JGCT and its recurrences/metastases, but 2 of 4 JGCT recurrences were cured (one without surgery), suggesting full second-stage treatment for late (II-IV) stages; adjuvant treatment is not indicated for stage I after radical operations.
+relevance_to_jgct: Largest Russian single-center JGCT series (59 patients, 1964-2001) examining adjuvant chemotherapy in stage I and treatment of five progressing cases.
+conflicts_with: []
+overlaps_with:
+- url-059c307a95e8
+superseded_by: null
+retracted: false
+notes: 'Language read: Russian (CyberLeninka HTML; the saved page begins with the tail of the previous article''s reference list, ignored). The same 59 JGCT patients are analysed for surgery in the companion paper (record linked in overlaps_with) and likely contribute to other Blokhin series; do not add counts. Table 4 (five progressing patients) is garbled in the OCR; only the text-stated outcomes are used. Internal inconsistencies: the text describes the IIB patient''s recurrence treatment as radiotherapy 60 Gy followed by chemotherapy (regimen name unreadable in OCR, ''ASV''), while the companion paper says both curable relapses were treated by organ-sparing surgery plus chemotherapy; the IIC patient is described here as refusing treatment and in the companion paper as dying 24 months after a lung metastasis. Adult-type results (115 patients; platinum regimens fewer recurrences) are not extracted. Patient ages are not given in this paper (cohort age 5 months to 58 years, per the companion
+  paper).'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

@@ -1,0 +1,78 @@
+source_id: 287111e71d8d
+source_type: url
+source_tier: peer_reviewed
+source_url: https://ir.jikei.ac.jp/records/13652
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://ir.jikei.ac.jp/record/13652/files/137-1-11.pdf
+abstract_source: null
+language: ja
+pmid: null
+doi: null
+pmcid: null
+title: Juvenile granulosa cell tumor of the testis in a newborn boy (新生児期に発見された精巣若年型顆粒膜細胞腫の1例)
+journal: Tokyo Jikeikai Medical Journal (東京慈恵会医科大学雑誌) 137:11-14
+year: 2022
+first_author: Uchida G
+study_type: case_report
+tumor_site: testis
+n_jgct_patients: 1
+age_range: 27 days
+alterations:
+- gene: alpha-inhibin
+  alteration: immunohistochemistry positive
+  frequency: 1 of 1
+  notes: null
+- gene: calretinin
+  alteration: immunohistochemistry weakly and partly positive
+  frequency: 1 of 1
+  notes: null
+- gene: AFP, glypican-3, SALL4, D2-40, hCG
+  alteration: immunohistochemistry negative
+  frequency: 1 of 1
+  notes: null
+treatments:
+- regimen: High inguinal orchiectomy (cord ligated through an inguinal approach, tumour delivered through the scrotum)
+  setting: primary surgery, pT1
+  n: 1
+  outcome: no recurrence about 2 years after surgery
+presentation:
+- right testicular enlargement noticed at birth
+- 20 mm firm testis
+- multicystic 'honeycomb' ultrasound pattern without normal testis tissue
+- serum AFP 21,419 ng/mL and CEA 62.4 at 27 days of age
+key_findings:
+- 'Jikei University pediatric surgery, Tokyo: an uneventful pregnancy; right testicular enlargement found at the birth examination; referred at 10 days of age. Right testis about 20 mm, mobile, elastic-firm.'
+- 'Ultrasound: 19.1 x 13.9 mm nodule with anechoic areas, septated multicystic (''honeycomb'') structure with a small solid part and rich peripheral flow; no normal testicular tissue; left testis normal. Serum CEA 62.4, AFP 21,419 ng/mL, hCG-beta below detection (the authors note AFP and hCG were within the normal range for age).'
+- 'Because no normal testis could be seen and malignancy could not be excluded, a high orchiectomy was done at 27 days: inguinal high ligation, then delivery of the oedematous tumour through the scrotum with the dartos fascia to avoid rupture through the external ring. Specimen 20 x 15 x 15 mm; no visible boundary between tumour and testis.'
+- 'Pathology: well-demarcated lobulated tumour with a pseudocapsule, follicle formation, high N/C ratio, nuclear size variation and mitoses; inhibin-alpha positive, calretinin focally weak, AFP, glypican-3, SALL4, D2-40 and hCG negative; no vascular invasion, margins clear. Diagnosis: juvenile granulosa cell tumour, pT1 (UICC 8th).'
+- 'Follow-up protocol set with paediatrics: ultrasound, AFP, CEA, hCG-beta and chest X-ray at 3 and 6 months and at 1, 1.5 and 3 years, CT only if needed. All markers fell to the normal range by about 1.5 years; no recurrence or metastasis about 2 years after surgery. The authors suggest AFP and hCG monitoring is unnecessary in future cases and that, when normal testis is seen on ultrasound, enucleation (with frozen section) is preferable to orchiectomy.'
+- 'Discussion figures cited from the literature: JGCT makes up 3-8% of neonatal testicular tumours; about 20% of cases have chromosomal abnormalities; only a few Japanese reports exist.'
+relevance_to_jgct: Neonatal testicular JGCT with marker values, ultrasound appearance, surgical approach and a written follow-up schedule; Japanese-language institutional journal.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Read in full in Japanese from the Jikei repository PDF (text layer clean). The English abstract gives the age as 27 days at surgery; the body says referred at 10 days. CEA is printed as '62.4 mg/dl' in the body and '62.4 ng/ml' in the abstract; the abstract's unit is the plausible one. The discussion also mentions mild NSE elevation preoperatively, not given in the case section.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- sex: M
+  site: testis
+  stage: pT1
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  tumor_size_cm: 2
+  presentation:
+  - scrotal_mass
+  surgery: orchiectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: false
+  outcome: NED
+  follow_up_months: 24
+  notes: stage is UICC pT1; follow-up 'about 2 years'
+  id: '1'
+  age_years: 0.07

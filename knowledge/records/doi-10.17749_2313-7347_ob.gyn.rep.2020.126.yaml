@@ -1,0 +1,38 @@
+source_id: 10.17749/2313-7347/ob.gyn.rep.2020.126
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.17749/2313-7347/ob.gyn.rep.2020.126
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://cyberleninka.ru/article/n/kliniko-gistologicheskie-kriterii-stromalno-kletochnyh-opuholey-yaichnikov-s-elementami-polovogo-tyazha
+abstract_source: null
+language: ru
+pmid: null
+doi: 10.17749/2313-7347/ob.gyn.rep.2020.126
+pmcid: null
+title: Clinical and histological criteria of ovarian stromal tumors with sex cord elements
+journal: Akusherstvo, Ginekologiya i Reproduktsiya (Obstetrics, Gynecology and Reproduction)
+year: 2020
+first_author: Beyshembaev AM
+study_type: cohort
+tumor_site: ovary
+n_jgct_patients: 18
+age_range: 12-36 years (mean 22.4)
+alterations: []
+treatments: []
+presentation: []
+key_findings:
+- 'Retrospective non-comparative study at the Blokhin National Medical Research Center of Oncology (Russia) and the National Center of Oncology and Hematology (Kyrgyzstan): more than 10,000 case records of ovarian cancer reviewed; 473 patients with stromal cell ovarian tumors, 456 of them with sex cord elements (adult-type granulosa cell tumor 399, 87.5%; juvenile-type granulosa cell tumor (JGCT) 18, 3.9%; androblastoma 39, 8.6%). Among 417 granulosa cell tumors, 95.7% were adult-type and 4.3% juvenile.'
+- JGCT patients' age ranged from 12 to 36 years, mean 22.4 years, which the authors say matches world data; JGCT frequency 3.9% of all stromal tumors and 4.3% of all granulosa cell tumors.
+- 'The authors'' general description of JGCT (from the literature): not more than 5% of granulosa cell tumors; more than 80% under 30 years; diffuse and follicular structures; immature theca and granulosa cells with lipid-rich cytoplasm; marked nuclear-cellular pleomorphism and high proliferative activity; mainly girls of puberty (oligomenorrhea in adolescents); macroscopically similar to adult-type, cystic-solid; favorable prognosis because usually found early.'
+- Immunohistochemistry was available for 423 patients; in the whole group of 456, 10-year survival was 17.2% with necrobiotic changes in the tumor versus 78.1% without; stage and necrosis were the main unfavorable factors. These outcome figures are for all stromal tumors (mostly adult-type) and are not given for JGCT.
+relevance_to_jgct: Provides a count (18) and age range (12-36 years) of juvenile-type granulosa cell tumors within a Russian-Kyrgyz series of 456 sex cord-stromal tumors, with no JGCT-specific outcomes.
+conflicts_with: []
+overlaps_with:
+- doi-10.52422_22278710_2026_2_34
+superseded_by: null
+retracted: false
+notes: 'Language read: Russian (CyberLeninka HTML, DOI landing on the journal site not used). Doubtful: the ''juvenile type'' label applies to patients up to 36 years (mean 22.4) with no description of the diagnostic criteria used and no JGCT-specific stage, treatment or outcome; the authors'' IHC data are not broken down by type. The same cohort of 456 is analysed in the 2026 paper in Onkoginekologiya (linked) and a related 473-patient analysis (Pelvic Surgery and Oncology 2020) reports the same 18 JGCT without further detail; do not add counts. Other types (adult-type, androblastoma) not extracted.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

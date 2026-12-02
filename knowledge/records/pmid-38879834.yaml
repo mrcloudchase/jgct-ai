@@ -2,14 +2,14 @@ source_id: '38879834'
 source_type: pmid
 source_tier: peer_reviewed
 source_url: https://pubmed.ncbi.nlm.nih.gov/38879834/
-retrieved_on: '2026-10-30'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://pubmed.ncbi.nlm.nih.gov/38879834/
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: PMC12675841
+abstract_source: null
 language: en
 pmid: '38879834'
 doi: 10.1007/s40477-024-00905-9
-pmcid: null
+pmcid: PMC12675841
 title: 'Testicular juvenile granulosa cell tumor: a case report.'
 journal: Journal of ultrasound
 year: 2025
@@ -18,21 +18,56 @@ study_type: case_report
 tumor_site: testis
 n_jgct_patients: 1
 age_range: 2 months
-alterations: []
-treatments: []
+alterations:
+- gene: SF1, cytokeratin (CKWS), inhibin, calretinin
+  alteration: immunohistochemistry positive
+  frequency: 1 of 1
+  notes: right testis biopsy
+- gene: podoplanin, PLAP, OCT4, SALL4
+  alteration: immunohistochemistry negative
+  frequency: 1 of 1
+  notes: null
+treatments:
+- regimen: Inguinal open biopsy of the right testis, then right radical inguinal orchiectomy with wedge (excisional) biopsy of the left upper-pole lesion
+  setting: bilateral testicular lesions in an infant
+  n: 1
+  outcome: not reported
 presentation:
-- painless testicular mass
-- bilateral
+- testicular asymmetry (right larger) in a healthy 2-month-old
+- right testis 27 x 15 mm with multiple anechoic cysts up to 7 mm
+- smaller heterogeneous area at the upper pole of the left testis
+- AFP 184 ng/mL (physiologically high in infancy), beta-hCG normal
 key_findings:
-- 2-month-old infant with bilateral testicular JGCT.
-- Abstract describes testicular JGCT as appearing in the first months of life as a painless testicular mass, with cystic ultrasound appearance, follicular histology, and inhibin immunoreactivity.
-- Treatment involves conservative surgery when feasible (per authors).
-relevance_to_jgct: Rare bilateral testicular JGCT in an infant.
+- 'Italian case: a healthy 2-month-old with testicular asymmetry. Ultrasound: right testis 27 x 15 mm, diffusely heterogeneous with multiple anechoic cysts (largest about 7 mm), little residual parenchyma, moderately hyperaemic; left testis about 15 x 6 mm with a roundish heterogeneous area at the upper pole (7 x 6 mm in the text, 15 x 6 mm in the figure legend). Chest X-ray and abdominal ultrasound negative.'
+- Beta-hCG normal; AFP 184 ng/mL (laboratory range below 10), which the authors attribute to physiologically high infant AFP.
+- 'Open inguinal biopsy of the right testis: well-encapsulated testis with small internal cysts; histology showed large follicles lined by polygonal cells with basophilic material, positive for SF1, cytokeratin, inhibin and calretinin and negative for podoplanin, PLAP, OCT4 and SALL4, consistent with JGCT.'
+- Right orchiectomy with ligation of the cord at the internal ring, and a wedge biopsy of the subcentimetre left lesion through an inguinal approach. The left biopsy's histology and the follow-up are not reported, although the abstract calls the case bilateral JGCT.
+- 'Discussion: about 90% of testicular JGCT are diagnosed in infancy; usually unilateral; about 20% have chromosomal abnormalities; AFP is unreliable in infants; the authors favour testis-sparing surgery when healthy parenchyma remains, citing no reported recurrence or metastasis.'
+relevance_to_jgct: Infant testicular JGCT with bilateral lesions on ultrasound, immunohistochemical panel and staged biopsy-then-orchiectomy approach.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Abstract only; fulltext fetch returned no open-access text despite a PMC ID listed (PMC12675841). Treatment and outcome of this patient not given in abstract. Written from the abstract only (restored 2026-10-31 under the abstract rule); full text not obtainable by any open route.
+notes: 'Upgraded 2026-12-02 from the abstract record: full text now served by the PMC website (PMC12675841). The abstract''s ''bilateral JGCT'' rests on the left-sided ultrasound lesion and wedge biopsy; the article does not report the left biopsy result. The left lesion size differs between text (7 x 6 mm) and figure legend (15 x 6 mm). Reference 3 is an unrelated HER-2 breast cancer paper cited for JGCT prognosis.'
 review_status: draft
 reviewed_by: null
 reviewed_on: null
+patients:
+- id: '1'
+  sex: M
+  age_years: 0.17
+  site: testis
+  stage: null
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  tumor_size_cm: 2.7
+  presentation:
+  - scrotal_mass
+  surgery: orchiectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: null
+  outcome: unknown
+  follow_up_months: null
+  notes: right orchiectomy after biopsy; left upper-pole lesion wedge-biopsied, result not reported

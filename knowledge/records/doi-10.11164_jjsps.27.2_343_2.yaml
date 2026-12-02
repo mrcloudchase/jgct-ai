@@ -1,0 +1,64 @@
+source_id: 10.11164/jjsps.27.2_343_2
+source_type: doi
+source_tier: conference_abstract
+source_url: https://doi.org/10.11164/jjsps.27.2_343_2
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://www.jstage.jst.go.jp/article/jjsps/27/2/27_KJ00000876954/_pdf/-char/ja
+abstract_source: null
+language: ja
+pmid: null
+doi: 10.11164/jjsps.27.2_343_2
+pmcid: null
+title: 卵巣原発 juvenile granulosa cell tumor の1乳児例 (An infant with primary ovarian juvenile granulosa cell tumour)
+journal: Journal of the Japanese Society of Pediatric Surgeons 27(2):343 (12th Tohoku regional pediatric malignant tumour case meeting)
+year: 1991
+first_author: Numazaki N
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 4 months
+alterations: []
+treatments:
+- regimen: Right salpingo-oophorectomy
+  setting: primary surgery
+  n: 1
+  outcome: hormones normalised; in outpatient follow-up
+presentation:
+- abdominal distension
+- mild bilateral breast enlargement
+- vulval swelling
+- raised E1, E2, E3, progesterone and testosterone
+key_findings:
+- 'Meeting abstract from Tohoku University paediatrics and paediatric surgery: a 4-month-old girl with abdominal distension, mild bilateral breast enlargement and vulval swelling.'
+- Ultrasound and CT suggested an ovarian tumour; right salpingo-oophorectomy; pathology granulosa cell tumour (titled juvenile granulosa cell tumour).
+- Preoperative estrone, estradiol, estriol, progesterone and testosterone were all high and normalised after surgery; she was being followed as an outpatient.
+relevance_to_jgct: Infant ovarian JGCT with mixed estrogen and androgen excess (1991 Japanese meeting abstract).
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Complete meeting abstract read from the J-STAGE PDF (OCR text layer). Stage, tumour size and follow-up length are not stated.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- sex: F
+  site: ovary
+  stage: null
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  tumor_size_cm: null
+  presentation:
+  - precocious_puberty
+  - abdominal_mass_or_distension
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: null
+  chemo_setting: null
+  relapse: null
+  outcome: unknown
+  follow_up_months: null
+  notes: hormones normalised after surgery
+  id: '1'
+  age_years: 0.33

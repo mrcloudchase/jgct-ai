@@ -1,0 +1,68 @@
+source_id: 8038529d6a27
+source_type: url
+source_tier: peer_reviewed
+source_url: https://cyberleninka.ru/article/n/klinicheskiy-sluchay-gigantskoy-granulezokletochnoy-opuholi-yaichnika
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://cyberleninka.ru/article/n/klinicheskiy-sluchay-gigantskoy-granulezokletochnoy-opuholi-yaichnika
+abstract_source: null
+language: ru
+pmid: null
+doi: null
+pmcid: null
+title: Clinical case of a giant ovarian granulosa cell tumor
+journal: Sibirskoe meditsinskoe obozrenie
+year: 2014
+first_author: Tskhay VB
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 16 years
+alterations: []
+treatments:
+- regimen: laparotomy, left salpingo-oophorectomy and omentum resection
+  setting: surgery
+  n: 1
+  outcome: smooth postoperative course; discharged; no follow-up reported
+presentation:
+- lower abdominal aching pain for 2 weeks
+- general weakness
+- pelvic mass reaching the umbilicus
+key_findings:
+- A 16-year-old girl (menarche at 13, regular cycle, sexually active since 14, never pregnant) presented after 2 weeks of aching lower abdominal pain worse in the evening and general weakness.
+- Ultrasound showed a pelvic mass, enlarged uterus, endometrial hyperplasia and free pelvic fluid; blood count and biochemistry were normal and serum hCG did not exceed normal. MRI and other imaging showed a mass occupying almost the whole small pelvis and lower abdomen; erosive gastritis was found (biopsy taken). Palpation found a dense, little mobile mass of 30 x 20 cm filling the pelvis, up to the umbilicus.
+- At laparotomy the left ovary was a large bumpy tumor of 30 x 20 x 20 cm with the tube spread over it; about 100 ml of serous effusion was present, the parietal peritoneum was smooth, uterus normal, right ovary 20 x 20 x 15 mm, liver and spleen normal, para-aortic and iliac nodes not enlarged. Left salpingo-oophorectomy and omentum resection were done.
+- 'Cut surface: multichambered tumor with uneven structure, areas of bright red ''boiled-meat'' type, some chambers with serous-hemorrhagic content. Frozen section: granulosa or theca cell benign cystoma; final histology confirmed a benign granulosa cell tumor. The abstract states the case was a juvenile-type JGCT of stage I, with a hoped-for favorable prognosis after surgery.'
+- No adjuvant treatment and no follow-up are reported; the discussion repeats general literature (juvenile type about 5% of granulosa cell tumors, about 90% stage I, size up to 40 cm).
+relevance_to_jgct: Adolescent with a giant (30 cm) stage I ovarian granulosa cell tumor labelled juvenile type, presenting only 2 weeks before diagnosis.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Language read: Russian (CyberLeninka HTML; the saved page also contains the reference list of the preceding article, ignored). Doubtful points: the abstract calls it juvenile type, but the body gives no histological features (mitoses, nuclear atypia, follicle pattern), no immunohistochemistry and no stage explanation, and calls it a ''benign'' tumor; at age 16 the juvenile label rests on the authors'' statement only. Capsule integrity, rupture, peritoneal cytology of the effusion and hormone levels are not reported; no precocious puberty (post-pubertal). The case text mentions an imaging-based diagnosis of erosive gastritis, unrelated to the tumor.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 16
+  site: ovary
+  stage: I
+  stage_system: null
+  rupture: unknown
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: 30
+  presentation:
+  - abdominal_pain
+  - abdominal_mass_or_distension
+  syndrome: null
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: null
+  chemo_setting: null
+  relapse: null
+  relapse_months: null
+  outcome: unknown
+  follow_up_months: null
+  notes: stage given only as '1st stage' in the abstract; 100 ml serous effusion, cytology not reported; omentum resected; no follow-up

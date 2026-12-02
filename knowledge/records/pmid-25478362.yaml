@@ -1,0 +1,82 @@
+source_id: '25478362'
+source_type: pmid
+source_tier: peer_reviewed
+source_url: https://pubmed.ncbi.nlm.nih.gov/25478362/
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://jcdr.net/articles/PDF/4935/9510_CE(Ra)_F(Sh)_PF1(SNAK)_PFA(AK).pdf
+abstract_source: null
+language: en
+pmid: '25478362'
+doi: 10.7860/jcdr/2014/9510.4935
+pmcid: PMC4253180
+title: 'Ovarian juvenile granulosa cell tumour in childhood: uncommon gynecological malignancy.'
+journal: Journal of Clinical and Diagnostic Research
+year: 2014
+first_author: Nikumbh DB
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 2 years
+alterations:
+- gene: calretinin
+  alteration: immunohistochemistry diffusely positive
+  frequency: 1 of 1
+  notes: null
+- gene: alpha-inhibin
+  alteration: immunohistochemistry focally positive
+  frequency: 1 of 1
+  notes: null
+- gene: CD99
+  alteration: immunohistochemistry focally positive
+  frequency: 1 of 1
+  notes: null
+- gene: AFP
+  alteration: immunohistochemistry negative
+  frequency: 1 of 1
+  notes: null
+treatments:
+- regimen: Exploratory laparotomy with left oophorectomy
+  setting: primary surgery; stage not stated
+  n: 1
+  outcome: not reported
+presentation:
+- abdominal distension for one month
+- left-sided abdominal pain for eight days
+- 8 x 6 cm palpable left abdominal mass
+- no signs of precocious puberty
+key_findings:
+- 'Letter to the editor from JMF''s ACPM Medical College, Dhule, India: a 2-year-old girl with one month of abdominal distension and eight days of left-sided abdominal pain, no vaginal bleeding; an 8 x 6 cm left abdominal mass; ultrasound showed a 10 x 8 cm well-defined solid lesion; right adnexa unremarkable.'
+- Exploratory laparotomy and oophorectomy. Specimen 11 x 9 x 6 cm, smooth and well circumscribed; cut surface a homogeneous solid grey-white tumour 9 x 8 x 5 cm with tiny cystic areas.
+- 'Histology: sheets, nodules, macro- and microfollicles, trabeculae and tubules of small round to oval cells with mildly pleomorphic nuclei; occasional Call-Exner bodies and grooved nuclei; fibrothecomatous stroma; occasional mitoses.'
+- 'Immunohistochemistry: calretinin diffusely positive; inhibin and CD99 focally positive; alpha-fetoprotein negative. Diagnosis: juvenile granulosa cell tumour of the left ovary.'
+- The authors stress that the child had no signs of precocious pseudopuberty, only pain and distension, unlike most JGCT presentations described in the literature they cite.
+relevance_to_jgct: Single pediatric ovarian JGCT case presenting with a mass and pain without endocrine signs; immunohistochemical panel stated.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Short two-page letter read in full from the JCDR PDF (the PMC copy is not in the OA subset). Stage, tumour markers, rupture status and follow-up are not reported. The text says GCT was 'first described in 1985 by Rokitansky', an evident error for 1855.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 2
+  site: ovary
+  stage: null
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  tumor_size_cm: 9
+  presentation:
+  - abdominal_pain
+  - abdominal_mass_or_distension
+  surgery: oophorectomy
+  chemotherapy: null
+  chemo_setting: null
+  relapse: null
+  outcome: unknown
+  follow_up_months: null
+  notes: specimen 11 x 9 x 6 cm; tumour itself 9 x 8 x 5 cm; no follow-up stated

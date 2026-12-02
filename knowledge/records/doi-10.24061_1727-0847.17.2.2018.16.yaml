@@ -1,0 +1,72 @@
+source_id: 10.24061/1727-0847.17.2.2018.16
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.24061/1727-0847.17.2.2018.16
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://kaos.bsmu.edu.ua/article/download/171528/171196
+abstract_source: null
+language: uk
+pmid: null
+doi: 10.24061/1727-0847.17.2.2018.16
+pmcid: null
+title: Clinical case of granulosa cell ovarian tumor
+journal: Clinical anatomy and operative surgery
+year: 2018
+first_author: Nykyfor LV
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 17 years
+alterations: []
+treatments:
+- regimen: 'Laparotomy (Pfannenstiel): right adnexectomy, partial omentectomy and biopsy of the contralateral ovary on the advice of an oncogynaecologist consulted online'
+  setting: primary surgery; no adjuvant therapy mentioned
+  n: 1
+  outcome: smooth recovery; monthly AMH within the age norm for one year and 3-monthly ultrasound without pathology of the remaining ovary
+presentation:
+- aching lower abdominal pain, right more than left
+- heavy and irregular menses for 2 months (heavy for the last year)
+- right ovarian cyst known by ultrasound 2 years earlier
+- 7 x 6 x 7 cm right adnexal mass
+- feminised facial features
+- idiopathic short stature
+key_findings:
+- 'Short communication from Bukovina State Medical University, Chernivtsi, Ukraine: a 17-year-old girl (menarche at 13, irregular painful heavy menses, not sexually active) with 2 months of aching right lower abdominal pain and heavier irregular menses; a right ovarian cyst had been seen on ultrasound 2 years earlier. She was followed by paediatricians for idiopathic short stature; secondary sex characteristics were age-appropriate, and facial features were feminised.'
+- Palpation found a firm-elastic 7 x 6 x 7 cm right iliac mass. Ultrasound reported a right adnexal mass ('teratoma?') and multifollicular transformation of both ovaries. Blood counts and biochemistry were normal. CA-125 was 36.44 U/mL (upper normal 35), HE4 42.41 pmol/L (normal), and anti-Mullerian hormone 156.4 (unit printed as 'ng/mg') was stated to be 15 times the upper reference value. Head CT (done because of the growth delay) showed no pathological change. Inhibin B was not measured.
+- 'At laparotomy (chosen because a borderline tumour was suspected) the tumour was a conglomerate: an ovary enlarged to 7 x 5 cm with papilloma-like surface growths plus two fluid-filled cysts (5 x 5 and 6 x 5 cm), and two further firm vesicular formations (4 x 5 and 2.5 x 1.5 cm) lying free in the anterior pouch; the right tube was adherent. Uterus, left adnexa and regional nodes looked normal. After an online consultation with a regional oncogynaecologist the operation was extended to right adnexectomy, partial omentectomy and contralateral ovarian biopsy.'
+- 'Macroscopy: solid 7 x 5 x 3.5 cm yellow-grey tumour with small necrosis foci, pinpoint haemorrhages and small serous or jelly-filled cysts, with two cysts (5 cm serous, 6 cm haemorrhagic). Frozen section showed no malignancy and was read as possibly juvenile-type granulosa cell tumour. Microscopy (H&E, Van Gieson, Sudan III): fibrous stroma, elongated to spindle theca cells enclosing scattered small round granulosa cells with hyperchromatic nuclei without grooves, no nuclear atypia, cysts lined by differentiated granulosa cells, marked luteinization of granulosa and theca cells with lipid accumulation, oedematous fibrothecomatous stroma with necrosis foci. Re-examination at the Kyiv City Clinical Oncology Centre confirmed it.'
+- 'Final histological conclusion as printed: ''stromal tumour of the ovary with elements of sex-cord stroma (10% of the area)''; the text elsewhere calls it a juvenile-type granulosa cell tumour. No mitotic count, immunohistochemistry, stage or size-based grading is given.'
+- Postoperative course was smooth; AMH was measured monthly for a year and stayed within the age-appropriate physiological norm, and ultrasound every 3 months showed no pathological change in the single remaining ovary. No adjuvant treatment is described.
+- The authors conclude that a solid-cystic ovarian mass should raise suspicion of granulosa cell tumour, that AMH (and serum inhibin B) are useful markers while CA-125 and HE4 are non-specific, and that online contact with oncologists helps intraoperative decisions; surgery is the main treatment. The introduction repeats general literature figures (juvenile type in the first three decades, over 90% 5- and 10-year survival, malignant transformation in 4-25%, about 5% extra-ovarian spread) that are from cited sources, not this case.
+relevance_to_jgct: Ukrainian adolescent JGCT case with markedly raised AMH and normal CA-125/HE-4.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Upgraded 2026-12-02 from the abstract record. Ukrainian full text translated. Doubtful classification: the pathology conclusion is ''stromal tumour with sex-cord stroma elements (10%)'' with no immunohistochemistry or mitotic count, while the narrative and abstract call it juvenile-type GCT; theca-cell and luteinized stromal features dominate the description, so a luteinized thecoma or other stromal tumour is not excluded by the text. Stage (FIGO) is not stated; whether the free vesicular formations in the pouch meant rupture is not stated; ascites and cytology are not mentioned. Follow-up is about 12 months (AMH monthly for a year). The AMH unit ''ng/mg'' appears to be a typographical error. Staging details of the omentum and contralateral ovary biopsy results are not reported.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 17
+  site: ovary
+  stage: null
+  stage_system: null
+  rupture: unknown
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: 7
+  presentation:
+  - abdominal_pain
+  - menstrual_change
+  syndrome: null
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: false
+  outcome: NED
+  follow_up_months: 12
+  notes: right adnexectomy plus partial omentectomy and contralateral ovarian biopsy; classification as JGCT not supported by IHC; chemotherapy not mentioned (recorded none as no adjuvant treatment described)

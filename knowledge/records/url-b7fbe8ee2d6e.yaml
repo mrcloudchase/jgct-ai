@@ -1,0 +1,65 @@
+source_id: b7fbe8ee2d6e
+source_type: url
+source_tier: peer_reviewed
+source_url: https://dl.ndl.go.jp/pid/10754066
+retrieved_on: '2026-12-02'
+evidence_basis: abstract
+full_text_source: null
+abstract_source: https://dl.ndl.go.jp/api/item/search/info:ndljp/pid/10754066
+language: ja
+pmid: null
+doi: null
+pmcid: null
+title: Ovarian juvenile granulosa cell tumor with tumor rupture and massive ascites (腫瘍破裂,大量腹水貯留を伴った卵巣若年性顆粒膜細胞腫の1幼児例)
+journal: Shoni Gan (小児がん, Journal of the Japanese Society of Pediatric Oncology) 43(1):18-21
+year: 2006
+first_author: Tokuhara K
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 4 years 9 months
+alterations: []
+treatments:
+- regimen: Left salpingo-oophorectomy
+  setting: ruptured tumour with about 3,000 mL of bloody ascites
+  n: 1
+  outcome: not stated in abstract
+presentation:
+- marked abdominal distension
+- areolar swelling
+- massive ascites
+- CA125 90.5 U/mL, LDH 821 U/L
+key_findings:
+- 'Abstract (Kansai Medical University paediatric surgery): a girl aged 4 years 9 months transferred with marked abdominal distension and areolar swelling. Imaging showed massive ascites and a 10 cm tumour with solid and cystic parts; CA125 90.5 U/mL and LDH 821 U/L were high.'
+- 'Laparotomy found about 3,000 mL of pale bloody ascites and a ruptured 10 cm left ovarian tumour; left adnexectomy was done. Histology: juvenile granulosa cell tumour.'
+relevance_to_jgct: Pediatric JGCT presenting with rupture and massive ascites; Japanese pediatric oncology journal.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Abstract only: the 4-page paper is in the NDL Digital Collections (internet-public) but its PDF is served only with a session token to the browser viewer, which was not circumvented; the Japanese abstract was read from the NDL item metadata. Stage, adjuvant treatment and outcome are in the full text only.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- sex: F
+  site: ovary
+  stage: null
+  stage_system: null
+  rupture: preoperative
+  malignant_ascites: null
+  tumor_size_cm: 10
+  presentation:
+  - abdominal_mass_or_distension
+  - precocious_puberty
+  - ascites
+  - rupture_or_hemoperitoneum
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: null
+  chemo_setting: null
+  relapse: null
+  outcome: unknown
+  follow_up_months: null
+  notes: rupture timing inferred as found at laparotomy; ~3,000 mL bloody ascites
+  id: '1'
+  age_years: 4.75

@@ -1,0 +1,62 @@
+source_id: 2a1f3af92873
+source_type: url
+source_tier: peer_reviewed
+source_url: https://cyberleninka.ru/article/n/opredelenie-stepeni-zlokachestvennosti-opuholey-stromy-polovogo-tyazha-yaichnikov-s-pomoschyu-mnogofaktornyh-metodov
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://cyberleninka.ru/article/n/opredelenie-stepeni-zlokachestvennosti-opuholey-stromy-polovogo-tyazha-yaichnikov-s-pomoschyu-mnogofaktornyh-metodov
+abstract_source: null
+language: ru
+pmid: null
+doi: null
+pmcid: null
+title: Grading of ovarian sex cord-stromal tumors by multi-factor analysis
+journal: Vestnik RONTs im. N.N. Blokhina RAMN
+year: 2001
+first_author: Glazkova TG
+study_type: cohort
+tumor_site: ovary
+n_jgct_patients: 12
+age_range: null
+alterations: []
+treatments: []
+presentation: []
+key_findings:
+- Computer analysis of 634 patients with ovarian sex cord-stromal tumors managed at the Blokhin Russian Cancer Research Center in 1963-1998 (424 with malignant tumors, 96 followed 10-15 years); each case was described by 183 features, reduced to 36 by information content. The malignancy-grade training groups (table 2) comprised 24 low, 33 intermediate and 41 high grade cases (98).
+- 'Distribution by diagnosis (figure 2): adult-type granulosa cell tumor 58%, juvenile-type granulosa cell tumor (JGCT) 22%, androblastoma 16%, others 4%.'
+- 'Malignancy grade was defined by clinical course: high = progression (recurrence, metastases or death) within 5 years, intermediate = progression after more than 5 years, low = no progression for more than 10 years. Vascular invasion, nuclear atypia, tumor differentiation, necrosis and extra-ovarian spread were the most informative features (information values 0.27, 0.19, 0.18, 0.12, 0.11); for JGCT the differentiation feature does not apply.'
+- 'Table 2 (histology within grade): JGCT numbered 8 (38.1%) in low, 0 in intermediate and 4 (10.5%) in high malignancy grade (12 JGCT in all; adult-type 6/31/29, androblastoma 7/2/5).'
+- 'Table 9 (histological type against clinical course, 12 JGCT): progression within 5 years in 4 (33%), after 5 years in 0, no progression in 8 (67%); the text instead says JGCT had a favorable course in 71% (adult-type 45%, androblastoma 63%) and that the WHO histological classification correlated only weakly with course (chi-square 4.95, p<0.08).'
+- 'A decision rule using JGCT-specific scoring (table 7) was built; overall the decision rule recognised malignancy grade with more than 87% accuracy (table 8: low 19/19, intermediate 29/32, high 26/29) and correlated 100% with clinical course, outperforming FIGO stage (chi-square 63.80 for FIGO, 36.0 for the new grading).'
+- 'Worked example 3: a girl of 1 year 8 months (biopsy 1983) with a hormone-active left ovarian tumor, stage Ia, had left adnexectomy and omentectomy; histology JGCT with mild nuclear atypia, no dark cells, moderate mitotic activity, no extra-ovarian spread, capsule damage, vascular invasion, emboli or necrosis; low malignancy; alive without disease after 11 years.'
+relevance_to_jgct: Russian cohort of sex cord-stromal tumors with a JGCT-specific malignancy scoring table, a 12-case JGCT outcome count and one described infant case.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Language read: Russian with English parallel text (CyberLeninka HTML; the saved page begins with the end of an unrelated article about uPA in ovarian cancer, ignored). Internal inconsistencies: figure 2 gives JGCT as 22% while table 2/table 9 count only 12 JGCT (12 of 98 would be about 12%); table 8 totals 80 cases while the grading groups total 98; text gives 71% favorable course in JGCT, table 9 gives 67% without progression. The cohort was treated at the same institution during the same decades as the Blokhin 59-patient JGCT series (other records), so overlap of patients is plausible but not stated; not linked. Immunohistochemistry, electron microscopy and DNA flow data were collected but are not reported separately for JGCT. n_jgct_patients=12 is the count in table 9/table 2; the 22% in figure 2 would imply a larger JGCT group.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '3'
+  sex: F
+  age_years: 1.67
+  site: ovary
+  stage: IA
+  stage_system: FIGO (pre-2014)
+  rupture: none
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: null
+  presentation:
+  - other
+  syndrome: null
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: null
+  chemo_setting: null
+  relapse: false
+  relapse_months: null
+  outcome: NED
+  follow_up_months: 132
+  notes: hormone-active tumor of left ovary; adnexectomy + omentectomy (operated 09.02.83); mild nuclear atypia, no dark cells, moderate mitotic activity; no capsule damage, vascular invasion, emboli or necrosis; low malignancy grade; 11 years without disease; 'example 3' in the paper

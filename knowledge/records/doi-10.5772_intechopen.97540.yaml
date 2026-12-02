@@ -1,0 +1,49 @@
+source_id: 10.5772/intechopen.97540
+source_type: doi
+source_tier: other
+source_url: https://doi.org/10.5772/intechopen.97540
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://doi.org/10.5772/intechopen.97540
+abstract_source: null
+language: en
+pmid: null
+doi: 10.5772/intechopen.97540
+pmcid: null
+title: Genetics and Mutational Landscape of Ovarian Sex Cord-Stromal Tumors
+journal: IntechOpen eBooks
+year: 2021
+first_author: Nguyen T
+study_type: review
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations:
+- gene: GNAS (gsp oncogene)
+  alteration: somatic mutation
+  frequency: approximately 30% of jGCT
+  notes: as stated by the chapter's authors, from the literature
+- gene: AKT1
+  alteration: activating mutations or duplications
+  frequency: approximately 60% of jGCT
+  notes: as stated by the chapter's authors, from the literature; the abstract says 'AKT gene'
+treatments: []
+presentation: []
+key_findings:
+- Narrative review chapter (Hudson Institute, Australia; book 'Ovarian Cancer - Updates in Tumour Biology and Therapeutics', 2021) on the genetics of ovarian sex cord-stromal tumours (SCST). It states SCST are about 8% of ovarian cancers and granulosa cell tumours (GCT) about 90% of SCST; juvenile GCT (jGCT) is stated to be about 5% of all GCT, and the two types are said not to be defined by age alone.
+- 'Histology as described by the authors: jGCT shows a follicular or diffuse pattern of larger luteinized cells, eosinophilic or vacuolated cytoplasm, round hyperchromatic or bizarre nuclei without the nuclear grooves of adult GCT, no Call-Exner bodies, a high mitotic rate and marked atypia; despite the more aggressive appearance the prognosis is described as generally better than adult GCT. Radiology and gross morphology do not reliably separate jGCT from adult GCT, so diagnosis rests mainly on histology, increasingly aided by molecular markers.'
+- gsp (GNAS, Galpha-s) activating mutations at codon 201 (R201C or R201H) are stated to occur in approximately 30% of jGCT and to be reported (citing Kalfa 2006) as associated with a poorer prognosis; they are said not to be found in adult GCT.
+- 'AKT1: citing Bessiere 2015, the chapter states that more than 60% of jGCT carried an in-frame duplication of the pleckstrin-homology domain activating AKT1, with other AKT1 point mutations of uncertain significance; the mutant proteins are proposed to be hyperactive with constitutive FOXO3 repression. A later transcriptomic study (Auguste 2015) is cited as showing expression changes from a limited set of transcription factors altered by AKT1 activation.'
+- 'FOXL2: jGCT lacks the FOXL2 C134W mutation of adult GCT (found in about 97% of adult GCT in the cited Shah 2009 study) and expresses FOXL2 at low or absent levels; low or absent FOXL2 expression in jGCT is stated to be associated with aggressive disease and poor prognosis. C134W is presented as a molecular diagnostic aid for adult GCT.'
+- 'Syndromes: ovarian jGCT is linked to Ollier disease and Maffucci syndrome; the chapter says the first case was reported in 1972 and 16 further cases have since been documented. Somatic mosaic IDH1/IDH2 mutations (over 90% of OD/MS tumour samples, 65% R132C) are described for the enchondromas, with the role in jGCT not explored. DICER1 mutations are described mainly for Sertoli-Leydig cell tumours; Peutz-Jeghers syndrome (STK11) is linked to annular-tubule SCST, not jGCT.'
+- 'Cell lines: COV434, long assumed to be a jGCT line because it lacks FOXL2 and the C134W mutation, is reported in recent studies to be probably small cell carcinoma of the ovary, hypercalcaemic type (SMARCA2/SMARCA4 loss), so it may not represent primary jGCT; KGN is from an adult GCT. Existing mouse models are said not to recapitulate human GCT.'
+- The chapter reports no new patient data; the figures are the authors' summary of cited primary studies. Adult-GCT cytogenetics (trisomy 12/14, monosomy 22) and TERT promoter mutation are covered but are adult-type findings.
+relevance_to_jgct: Review chapter summarising the mutation landscape of JGCT (gsp about 30%, AKT about 60%) alongside adult GCT.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Upgraded 2026-12-02 from the abstract record. Full chapter read (IntechOpen page text, complete body and reference list). Narrative review: the percentages are the authors'' restatement of Kalfa 2006 (gsp) and Bessiere 2015 (AKT1) and must not be combined with primary records. The abstract says ''AKT gene mutations or duplications in 60%''; the body specifies ''>60%'' AKT1 PH-domain in-frame duplication. The chapter states the 30% gsp figure without giving the denominator. No patients reported.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

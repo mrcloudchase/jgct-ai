@@ -2,10 +2,10 @@ source_id: 10.1186/s43054-025-00368-5
 source_type: doi
 source_tier: peer_reviewed
 source_url: https://doi.org/10.1186/s43054-025-00368-5
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://doi.org/10.1186/s43054-025-00368-5
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://epag.springeropen.com/counter/pdf/10.1186/s43054-025-00368-5
+abstract_source: null
 language: en
 pmid: null
 doi: 10.1186/s43054-025-00368-5
@@ -13,29 +13,56 @@ pmcid: null
 title: 'Bilateral ovarian juvenile granulosa cell tumor in a neonate with Donohue syndrome: a case report and review of literature'
 journal: Egyptian Pediatric Association Gazette
 year: 2025
-first_author: Elbahbity Amany Reda
+first_author: Elbahbity AR
 study_type: case_report
 tumor_site: ovary
 n_jgct_patients: 1
 age_range: neonate
 alterations: []
 treatments:
-- regimen: Surgery plus metformin
-  setting: neonate with Donohue syndrome and bilateral JGCT
+- regimen: Laparotomy on day 6 of life with subcapsular excision of both ovarian masses; metformin 30 mg/kg/day from day 9, 45 mg/kg/day from day 12, with 2-hourly feeds, for Donohue syndrome
+  setting: bilateral congenital JGCT; no chemotherapy
   n: 1
-  outcome: Died on day 30 of life of fulminant necrotizing enterocolitis
+  outcome: died on day 30 of life of fulminant necrotizing enterocolitis; no tumour follow-up possible
 presentation:
-- congenital bilateral ovarian tumors
+- right haemorrhagic ovarian cyst on antenatal ultrasound at 37 weeks
+- markedly distended abdomen, clitoromegaly
+- bilateral multilocular cystic ovarian masses on MRI with suspected torsion
 - Donohue syndrome (severe insulin resistance)
 key_findings:
-- A neonate with Donohue syndrome (the most severe insulin-receptor defect, autosomal recessive, gene on 19p13) had congenital bilateral ovarian JGCT, treated surgically and with metformin, and died on day 30 of necrotizing enterocolitis.
-- The authors suggest the tumors are part of the natural course of the syndrome rather than a complication of treatment, and that surgery is needed when ovarian enlargement causes respiratory distress or threatens torsion.
+- 'Case report from Ain Shams University, Cairo: a female neonate (38 weeks, caesarean, consanguineous first-cousin parents, mother para 5, a 16-year-old brother on growth hormone for GH deficiency) with asymmetric IUGR (birth weight 1650 g, length 40 cm), elfin dysmorphic face, hypertrichosis, acanthosis nigricans, prominent nipples, distended abdomen, clitoromegaly and large hands and feet. Antenatal ultrasound at 37 weeks had shown a right haemorrhagic ovarian cyst.'
+- 'Day 2 labs: glucose 290-340 mg/dL, insulin 8559 uIU/mL (reference 2-25), C-peptide above 40 ng/mL; blood count, chemistry, AFP and beta-hCG normal. Donohue syndrome was diagnosed clinically and biochemically; no INSR gene analysis is reported. MRI on day 3: two large multilocular cystic lesions on the right (34.7 mL and 7.6 mL, normal for age 1.06 +/- 0.96 mL) and an enlarged uterus rotated toward them, so ovarian torsion was suspected.'
+- 'Laparotomy on day 6 confirmed bilateral ovarian enlargement with multilocular cysts; both masses were excised (subcapsular). Gross: circumscribed lobulated rubbery grey masses with cysts up to 0.6 cm. Microscopy: nodular sheets and scattered follicles with occasional basophilic luminal secretions, basophilic to pale cytoplasm, mitoses 5 per 10 HPF, a minor (under 10%) tubular-like component, luteinization and few nuclear grooves in the figure legend. Immunohistochemistry: strong diffuse inhibin and calretinin, SALL4 negative; diagnosis sex cord-stromal tumour, juvenile granulosa cell tumour. Stage and capsule status are not stated.'
+- 'Metformin and frequent feeding gave fairly good glycaemic control and better weight gain. Complications: cholestasis, mild hepatomegaly and nephrocalcinosis in week 2; on day 26 GH 0.5 ng/mL (low), IGF-1 99.6 (slightly high), oestradiol 44 pg/mL (ref 2-20), testosterone 1.98 ng/mL (ref 0.04-0.66), DHEA-S 265, FSH under 0.3 and LH 0.13 mIU/mL, TSH low. On day 30 she developed feeding intolerance and abdominal distension with pneumatosis intestinalis and portal venous gas (fulminant NEC) and severe hypoglycaemia (17 mg/dL) and died the same day.'
+- 'Authors'' interpretation: hyperinsulinaemia acting through ovarian IGF-1 receptors may drive ovarian enlargement, cysts and tumours, so the JGCT is more likely part of the natural course of Donohue syndrome than a treatment effect; they claim this is the first Donohue case with a JGCT fully formed antenatally and cite two earlier cases (a 35-month-old girl on rIGF-1 for 16 months, Weber 2014; and an untreated congenital case, Brisigotti 1993). They avoided rIGF-1 because of the tumour. Whether the neonatal oestradiol/androgen elevation arose from the tumour or the syndrome is not separated; no postoperative tumour markers are given.'
 relevance_to_jgct: Congenital bilateral JGCT in Donohue syndrome, a second report of this association.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: 'Upgraded 2026-12-02 from the abstract record. Full text read. Unstated: FIGO stage, capsule integrity/rupture, ascites, tumour size in cm (only MRI volumes and cyst diameter), post-resection hormone levels, any INSR genetic confirmation, and whether the excision was complete. Death was from NEC, not tumour. Possible overlap with Brisigotti 1993 (congenital bilateral JGCT in leprechaunism) is a different, earlier patient per the text.'
 review_status: draft
 reviewed_by: null
 reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 0.016
+  site: ovary
+  stage: null
+  stage_system: null
+  rupture: unknown
+  malignant_ascites: null
+  mitoses_per_10hpf: 5
+  tumor_size_cm: null
+  presentation:
+  - other
+  - abdominal_mass_or_distension
+  syndrome: Donohue syndrome (leprechaunism), clinical and biochemical diagnosis
+  surgery: cystectomy_or_enucleation
+  chemotherapy: none
+  chemo_setting: none
+  relapse: null
+  outcome: died_other
+  follow_up_months: 1
+  notes: bilateral JGCT, congenital; age given as 6 days at surgery; died day 30 of necrotizing enterocolitis

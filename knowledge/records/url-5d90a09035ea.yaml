@@ -1,0 +1,65 @@
+source_id: 5d90a09035ea
+source_type: url
+source_tier: conference_abstract
+source_url: https://fmu.repo.nii.ac.jp/records/2002592
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://fmu.repo.nii.ac.jp/record/2002592/files/FksmMedJ_76_p31.pdf
+abstract_source: null
+language: ja
+pmid: null
+doi: null
+pmcid: null
+title: 骨盤内膿瘍が疑われた若年型顆粒膜細胞腫の一例 (Juvenile granulosa cell tumour suspected to be a pelvic abscess)
+journal: Fukushima Medical Journal 76:31 (23rd Fukushima Pediatric Hematology-Oncology Meeting, 28 June 2025)
+year: 2025
+first_author: Mimori K
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 2 years
+alterations: []
+treatments:
+- regimen: Tumour removal, then right adnexectomy after frozen section could not exclude malignancy
+  setting: no dissemination, ascites cytology negative; no adjuvant chemotherapy
+  n: 1
+  outcome: no recurrence 2 years 9 months after surgery
+presentation:
+- fever of unknown origin unresponsive to 7 days of ceftriaxone
+- CRP 17 mg/dL, WBC 8,000/uL
+- 6 cm pelvic mass on contrast CT
+- no prior signs of precocious puberty
+key_findings:
+- 'Meeting abstract from Fukushima Medical University paediatric surgery and paediatric oncology: a 2-year-old girl with no signs of precocity presented with fever; WBC 8,000/uL, CRP 17 mg/dL; seven days of ceftriaxone for fever of unknown origin did not help.'
+- Contrast CT showed a pelvic mass about 6 cm across; an abscess after ovarian torsion was suspected and she was operated on the day after transfer.
+- A 6 cm right ovarian tumour without torsion; tube colour normal; no peritoneal dissemination or invasion; ascites cytology negative; no abscess in the specimen. Frozen section could not exclude malignancy, so a right adnexectomy was added.
+- 'Pathology: juvenile granulosa cell tumour without metastasis or dissemination; no postoperative chemotherapy; no recurrence 2 years 9 months after surgery.'
+- The authors note that JGCT is usually diagnosed only on the resected specimen and that fever has been reported as a presentation, so JGCT belongs in the differential of an antibiotic-resistant pelvic mass.
+relevance_to_jgct: Unusual presentation (fever with high CRP mimicking a pelvic abscess) of pediatric JGCT; 2025 Japanese meeting abstract.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Complete meeting abstract read from the Fukushima Medical University repository PDF (page image read directly; the PDF text layer is font-garbled). Stage is not given in FIGO terms.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- sex: F
+  site: ovary
+  stage: null
+  stage_system: null
+  rupture: none
+  malignant_ascites: false
+  tumor_size_cm: 6
+  presentation:
+  - other
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: false
+  outcome: NED
+  follow_up_months: 33
+  notes: fever, CRP 17; mimicked pelvic abscess
+  id: '1'
+  age_years: 2

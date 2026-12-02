@@ -405,3 +405,22 @@
   primary: true
   n: 18
   site: testis
+- record: url-4aefa4959ceb
+  label: Kerzhkovskaya 2007 (Blokhin centre and Moscow City Hospital 40, 1964-2001)
+  evidence_basis: full_text
+  group: blokhin2007
+  primary: true
+  n: 59
+  site: ovary
+  stage_I: 55
+  stage_I_note: tumour confined to one ovary in 55 of 59 (surgical companion paper url-059c307a95e8); 50 stage I after radical surgery analysed for adjuvant chemotherapy
+  followed: 59
+  relapses: 4
+  relapses_note: 4 recurrences plus 1 continued growth after incomplete surgery
+- record: url-3d87f4ef891a
+  label: Blokhin 1998 Moscow Oncology Society report (72 JGCT, 1963-1997)
+  evidence_basis: full_text
+  group: blokhin2007
+  primary: false
+  n: 72
+  site: ovary
