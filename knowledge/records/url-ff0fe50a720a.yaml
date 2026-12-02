@@ -1,0 +1,63 @@
+source_id: ff0fe50a720a
+source_type: url
+source_tier: peer_reviewed
+source_url: https://dl.ndl.go.jp/pid/10754813
+retrieved_on: '2026-12-02'
+evidence_basis: abstract
+full_text_source: null
+abstract_source: https://dl.ndl.go.jp/api/item/search/info:ndljp/pid/10754813
+language: ja
+pmid: null
+doi: null
+pmcid: null
+title: A case of relapsed juvenile granulosa cell tumor of the ovary with primary stage I (初発時stage Iで再発をきたした卵巣若年性顆粒膜細胞腫の1例)
+journal: Shoni Gan (小児がん) 45(1):41-45
+year: 2008
+first_author: Takizawa S
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 10 years
+alterations: []
+treatments:
+- regimen: Surgery alone at diagnosis (stage Ic), observation
+  setting: initial
+  n: 1
+  outcome: relapsed 5 months later as stage IIIc
+- regimen: Five courses of PEB (cisplatin, etoposide, bleomycin)-based chemotherapy, then removal of the affected ovary's tumours and partial hysterectomy, then further chemotherapy
+  setting: relapse
+  n: 1
+  outcome: disease-free 2 years after the end of treatment
+presentation: []
+key_findings:
+- 'Abstract (Osaka University and Osaka City General Hospital): a 10-year-old girl with ovarian JGCT, stage Ic at the first operation, given no further treatment.'
+- Five months later she relapsed with disease equivalent to stage IIIc. She received five courses of PEB-based chemotherapy, then oophorectomy on the affected side with removal of tumours and partial hysterectomy, then more chemotherapy.
+- She was free of disease two years after treatment ended. The authors conclude that caution is needed even when the first stage is I.
+relevance_to_jgct: Stage Ic pediatric JGCT relapsing early after surgery alone and salvaged with PEB and surgery; bears on the stage IC chemotherapy question.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Abstract only (English and Japanese abstracts from NDL item metadata; PDF served only to the token-protected viewer). The same team presented the case as poster OP17-4 at the 21st Japanese Society of Pediatric Oncology meeting (Shoni Gan 42(3):646, 2005; NDL pid 10753629, no abstract available). The IC substage and whether rupture occurred are in the full text only.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- sex: F
+  site: ovary
+  stage: IC
+  stage_system: FIGO (pre-2014)
+  rupture: null
+  malignant_ascites: null
+  tumor_size_cm: null
+  presentation: []
+  surgery: null
+  chemotherapy: none initially; PEB at relapse
+  chemo_setting: relapse
+  relapse: true
+  outcome: NED
+  follow_up_months: 24
+  notes: relapse stage IIIc; NED 2 years after end of treatment
+  id: '1'
+  age_years: 10
+  relapse_months: 5

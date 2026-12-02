@@ -1,0 +1,69 @@
+source_id: 10.11164/jjsps.40.7_939_1
+source_type: doi
+source_tier: conference_abstract
+source_url: https://doi.org/10.11164/jjsps.40.7_939_1
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://www.jstage.jst.go.jp/article/jjsps/40/7/40_KJ00003319477/_pdf/-char/ja
+abstract_source: null
+language: ja
+pmid: null
+doi: 10.11164/jjsps.40.7_939_1
+pmcid: null
+title: 成長ホルモン産生を認めた若年型卵巣顆粒膜細胞腫の1例 (Growth-hormone-producing juvenile ovarian granulosa cell tumour)
+journal: Journal of the Japanese Society of Pediatric Surgeons 40(7):939 (41st Kyushu pediatric surgery meeting)
+year: 2004
+first_author: Fukamizu S
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 4 years
+alterations:
+- gene: growth hormone
+  alteration: immunohistochemistry positive in tumour
+  frequency: 1 of 1
+  notes: with raised serum GH
+treatments:
+- regimen: Right salpingo-oophorectomy
+  setting: no metastasis
+  n: 1
+  outcome: not reported
+presentation:
+- breast enlargement (Tanner II), pubic hair and genital bleeding
+- height and weight above +2 SD
+- 5 cm mobile right lower abdominal mass
+- raised estradiol, testosterone and growth hormone
+key_findings:
+- 'Meeting abstract from Kurume University paediatric surgery and pathology: a 4-year-old girl with breast enlargement, pubic hair and genital bleeding; a mobile, soft 5 cm right lower abdominal mass; Tanner II breasts; height and weight above +2 SD.'
+- 'CT and MRI: a 50 x 62 x 65 mm solid right pelvic tumour. Serum estradiol, testosterone and growth hormone were all high; a hormone-producing tumour was diagnosed.'
+- 'The tumour arose from the right ovary without metastasis; right salpingo-oophorectomy. Pathology: juvenile granulosa cell tumour, with growth hormone positive on immunostaining.'
+relevance_to_jgct: Only report in the base of growth hormone production by a JGCT (raised serum GH and GH-positive tumour cells), in a 4-year-old with tall stature.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Complete meeting abstract read from the J-STAGE PDF (OCR text layer). Post-operative hormone levels and follow-up are not given.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- sex: F
+  site: ovary
+  stage: null
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  tumor_size_cm: 6.5
+  presentation:
+  - precocious_puberty
+  - virilization
+  - abdominal_mass_or_distension
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: null
+  chemo_setting: null
+  relapse: null
+  outcome: unknown
+  follow_up_months: null
+  notes: raised GH; GH-positive IHC
+  id: '1'
+  age_years: 4
