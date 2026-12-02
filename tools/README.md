@@ -31,6 +31,14 @@ python3 tools/validate.py && python3 tools/check_meta.py
 python3 tools/build_index.py
 ```
 
+## Lessons from 2026-12-02
+
+- In a `while read id ...; do python3 tools/fulltext.py ...; done < list` loop, give the command `</dev/null`: otherwise it can swallow the rest of the list from stdin and the loop ends early without error.
+- When Europe PMC is slow (30 s timeouts), skip `fulltext.py locate` and batch instead: PMIDs to PMCIDs/DOIs via `https://pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/?ids=<up to 150>&format=json`, then Unpaywall per DOI (fast), then `fulltext.py get <id> --url <oa url>` only for the hits.
+- PMC PDFs (`/articles/PMC<id>/pdf/...`) and the Europe PMC render backend now answer scripts with a proof-of-work page or 403; old scanned PMC articles stay unread. Not circumvented.
+- Japanese: search J-STAGE and CiNii OpenSearch with Japanese terms (若年型顆粒膜細胞腫, 若年性顆粒膜細胞腫), not only English. CiNii items link to WEKO3 repositories (`/record/<id>/files/<file>.pdf`) and to NDL Digital, whose item API (`https://dl.ndl.go.jp/api/item/search/info:ndljp/pid/<pid>`) gives the abstract (field `0041Dtct`) while the PDF needs a viewer token. Old J-STAGE meeting-abstract PDFs have spaced OCR text; remove spaces between CJK characters before reading, and read the page image (Read tool on the PDF) when the text layer is garbled.
+- Russian: CyberLeninka answers `POST https://cyberleninka.ru/api/search` (JSON) and its article pages hold the full text; strip the advertising scripts before counting mentions.
+
 ## Known limitations / ideas
 
 - `fetch.py` priority scoring is keyword-based and noisy; consider using PubMed publication types and MeSH.
