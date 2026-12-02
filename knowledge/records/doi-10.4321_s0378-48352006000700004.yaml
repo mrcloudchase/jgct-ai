@@ -2,10 +2,10 @@ source_id: 10.4321/s0378-48352006000700004
 source_type: doi
 source_tier: peer_reviewed
 source_url: https://doi.org/10.4321/s0378-48352006000700004
-retrieved_on: '2026-11-01'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://api.openalex.org/works/W1999994310
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://scielo.isciii.es/pdf/onco/v29n7/04.pdf
+abstract_source: null
 language: es
 pmid: null
 doi: 10.4321/s0378-48352006000700004
@@ -13,33 +13,61 @@ pmcid: null
 title: 'Tumor de células de la granulosa ovárico (TCG) juvenil: a propósito de un caso [Juvenile ovarian granulosa cell tumour: a case]'
 journal: Oncología (Barcelona)
 year: 2006
-first_author: null
+first_author: Perez Lopez ME
 study_type: case_report
 tumor_site: ovary
 n_jgct_patients: 1
-age_range: 36 years
+age_range: 30 years at diagnosis; about 36 at report
 alterations: []
-treatments: []
+treatments:
+- regimen: Right adnexectomy extended to total hysterectomy, left adnexectomy, appendectomy and omentectomy; no adjuvant chemotherapy (patient declined)
+  setting: primary surgery, stage Ic
+  n: 1
+  outcome: abdominal wall/pelvic recurrence 6 years later
+- regimen: Excision of 12 cm pelvic and abdominal-wall mass with rectus aponeurosis, then second excision 2 months later (tumour ruptured); BEP (bleomycin, etoposide, cisplatin) after the second recurrence
+  setting: relapse
+  n: 1
+  outcome: no evidence of recurrence on 3-monthly follow-up, BEP finished 6 months before the report
 presentation:
-- recurrence
+- hirsutism, overweight and amenorrhoea at age 30
+- growing ovarian cyst on ultrasound
+- '6 years later: palpable abdominal mass (recurrence)'
 key_findings:
-- The report presents a 36-year-old woman with a recurrence of a tumour the authors call juvenile ovarian granulosa cell tumour, with its therapeutic approach and current situation, plus a literature review.
-- The authors conclude that surgery is the standard therapy and chemotherapy is reserved for particular cases.
+- 'Clinical note from Ourense hospital, Spain: a 36-year-old woman (menarche 13, one caesarean delivery at 26) who at age 30 had hirsutism, overweight and amenorrhoea (earlier amenorrhoeic episodes controlled with oral contraceptives) and an ovarian cyst that grew markedly over 3 months on ultrasound.'
+- 'Primary surgery: right adnexectomy, extended after the intraoperative pathology result to total hysterectomy, left adnexectomy, appendectomy and omentectomy. Final pathology: granulosa cell tumour 6 cm, capsule fragmented during surgery, no other disease, staged Ic. Primary tumour had marked nuclear atypia, solid growth and a high mitotic index of 8-12 per high-power field; the authors regard these with rupture and size as poor prognostic features. The patient declined adjuvant chemotherapy.'
+- Follow-up with gynaecological examination, abdomino-pelvic CT and chest X-ray was normal until 6 years later, when an abdominal mass was palpated; fine-needle aspiration was positive for granulosa cell tumour. Staging CT, colonoscopy, cystoscopy and markers (bHCG, AFP, CA125, CA15.3, CA19.9, CEA) found only a 12 cm anterior left pelvic mass extending into the anterior abdominal wall (left rectus muscle to the umbilicus). It was excised with the rectus aponeurosis; the patient again declined chemotherapy.
+- Two months later there was a new recurrence in the abdominal wall (7 cm on CT) and pelvis; in November 2004 the pelvic tumour and part of the rectus muscles were excised (the tumour ruptured) and histology again confirmed granulosa cell tumour. She then accepted chemotherapy and received BEP, finished 6 months before the report; she is followed every 3 months with no evidence of recurrence.
+- Histology of primary and recurrences was 'compatible with GCT'; the figures show a diffuse pattern with uniform cells, eosinophilic cytoplasm, round nuclei with little pleomorphism and a mitotic figure. No immunohistochemistry or inhibin staining is reported; CA125 was normal.
+- The discussion is a general literature review (juvenile type about 5% of GCT, 80% prepubertal, links to Ollier and Maffucci; surgery is the standard; adjuvant chemotherapy only for poor-prognosis disease; BEP and PVB regimens with response in up to 65%; late recurrences common) taken from cited sources, not from this case.
 relevance_to_jgct: Spanish case of a recurrent tumour labelled juvenile GCT in a 36-year-old; the abstract gives no pathology or treatment details, so the classification cannot be assessed (age is atypical for JGCT).
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: 'Written from the abstract only (OpenAlex reconstruction); Very short abstract: no stage, histology, interval to recurrence, treatment or outcome. A JGCT label at age 36 may reflect older terminology or misclassification; the full text should be checked.'
+notes: 'Upgraded 2026-12-02 from the abstract record. Spanish full text translated. Doubtful classification: the title and abstract call the tumour ''juvenile'', but the case is a woman diagnosed at 30 with hirsutism/amenorrhoea, the primary showed solid growth, marked atypia and 8-12 mitoses/HPF, no Call-Exner or nuclear-groove description of the primary is given, and no immunohistochemistry; the text only says ''compatible with GCT'' and the discussion itself says juvenile type affects prepubertal girls and women under 30. This is more likely an adult-type GCT labelled juvenile (possibly with the text''s mention of Sertoli-Leydig component ''as in our patient'', which is not documented in the pathology). The English summary says 35 years, the Spanish abstract and text 36. Age at recurrence is about 36 (30 + 6 years). Dates of the first surgery are not given; the interval of the second relapse is 2 months after the first re-excision. Stage Ic is given in pre-2014 FIGO terms.'
 review_status: draft
 reviewed_by: null
 reviewed_on: null
 patients:
 - id: '1'
   sex: F
-  age_years: 36
+  age_years: 30
   site: ovary
+  stage: IC
+  stage_system: FIGO (pre-2014)
+  rupture: intraoperative
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: 6
+  presentation:
+  - other
+  - menstrual_change
+  syndrome: null
+  surgery: radical
+  chemotherapy: BEP
+  chemo_setting: relapse
   relapse: true
-  surgery: unknown
-  outcome: unknown
-  notes: Age at report/recurrence 36 (age at original diagnosis not stated).
+  relapse_months: 72
+  outcome: NED
+  follow_up_months: null
+  notes: 'presentation at 30: hirsutism, overweight, amenorrhoea; mitoses 8-12 per HPF (a range, not stored as a number); two further recurrences (abdominal wall/pelvis) treated by excision then BEP; adjuvant chemo declined initially; classification as juvenile doubtful'

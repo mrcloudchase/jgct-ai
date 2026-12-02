@@ -2,10 +2,10 @@ source_id: 10.3390/biochem6010005
 source_type: doi
 source_tier: peer_reviewed
 source_url: https://doi.org/10.3390/biochem6010005
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://doi.org/10.3390/biochem6010005
+retrieved_on: '2026-12-02'
+evidence_basis: full_text
+full_text_source: https://www.mdpi.com/2673-6411/6/1/5/pdf?version=1770793662
+abstract_source: null
 language: en
 pmid: null
 doi: 10.3390/biochem6010005
@@ -13,7 +13,7 @@ pmcid: null
 title: 'Paediatric Ovarian Neoplasms: Histopathological, Molecular, and Translational Perspectives'
 journal: BioChem
 year: 2026
-first_author: Marzullo Andrea
+first_author: Marzullo A
 study_type: review
 tumor_site: ovary
 n_jgct_patients: null
@@ -22,13 +22,18 @@ alterations: []
 treatments: []
 presentation: []
 key_findings:
-- 'Pathology-oriented review of pediatric ovarian neoplasms: sex cord-stromal tumors (Sertoli-Leydig, juvenile granulosa cell, adrenal-like stromal tumors) present nonspecifically or with endocrine signs; diagnosis integrates imaging, markers and immunohistochemistry; treatment prioritizes fertility-sparing surgery with selective adjuvant chemotherapy by histotype and stage; referral centers and multicenter studies are urged.'
+- Narrative review (Pathology Unit, University of Bari, Italy; BioChem 2026, 6, 5; received Dec 2025, published 11 Feb 2026) of paediatric ovarian neoplasms in three groups (germ cell, sex cord-stromal, epithelial), from an anatomical-pathology viewpoint. JGCT occupies one subsection (3.2.1) and a row of a summary table; there are no original patient data.
+- 'Epidemiology and clinical picture as stated by the authors: JGCT is the most frequent sex cord-stromal tumour of children and adolescents, followed by Sertoli-Leydig cell tumour; sex cord-stromal tumours overall are about 8% of ovarian neoplasms (from a cited source). JGCT is often hormonally active (oestrogens), causing precocious puberty, menometrorrhagia, uterine bleeding or other endocrine signs, and frequently presents as a progressively growing pelvic or abdominal mass.'
+- 'Pathology: cells with clear or eosinophilic cytoplasm in solid, nodular or follicular structures, sometimes with eosinophilic or basophilic secretions; Call-Exner bodies are absent or scarce, which distinguishes JGCT from the adult form. Immunohistochemistry: inhibin-alpha, calretinin and SF-1 are positive in granulosa cell tumours (table 1 lists estrogens as the secreted hormone); FOXL2, frequently mutated in adult GCT, is said to have a more limited role in the juvenile variant but to help separate adult from juvenile forms and from other stromal tumours (no figures given).'
+- 'Stage and treatment: many JGCT are FIGO stage I at diagnosis and conservative surgery may be sufficient, with a favourable prognosis absent high-risk signs or spread (the review gives no percentages). General principles for paediatric ovarian tumours: fertility-sparing surgery is recommended even in advanced stages, platinum-based chemotherapy (BEP, 5-day) is the standard for malignant germ cell tumours (3 cycles after complete stage I resection, 4 or more with residual disease); a checklist suggests for stage I completely resected tumours observation or BEP x3. Tumour-marker advice (AFP, bHCG, LDH, CA-125, inhibins) is general; a cited 45-child cohort found raised AFP and CA-125 more often in malignant than benign tumours (not JGCT-specific).'
+- 'Molecular: DICER1 is discussed only for Sertoli-Leydig tumours (genetic counselling and surveillance); microRNA signatures are called experimental; the review states targeted therapy options in paediatric ovarian cancer remain few and not standardised. No mention is made of AKT1, GNAS or other JGCT-specific driver alterations in the text read.'
+- 'Clinical vignette (table 2, from a cited case report, ref 76 Kanna 2020): a premenarchal child with early thelarche and vaginal bleeding, solid ovarian mass on ultrasound, histology JGCT, conservative surgery with favourable follow-up; no further details.'
 relevance_to_jgct: General pediatric review; JGCT specifics not in the abstract.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: MDPI BioChem; not indexed in PubMed. Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: Upgraded 2026-12-02 from the abstract record. Full open-access review read (19 pages incl. references). JGCT content is brief and entirely second-hand; it does not give stage-specific survival, recurrence rates, or JGCT molecular drivers (AKT1/GNAS), which makes it a weak source for those topics. Statements are the authors' summaries of cited literature and are not to be combined with primary records. No patients reported (vignette is a citation).
 review_status: draft
 reviewed_by: null
 reviewed_on: null
